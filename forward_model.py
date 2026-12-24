@@ -39,9 +39,12 @@ def stdev(x):
     return math.sqrt(sum((v - mu) ** 2 for v in x) / (len(x) - 1))
 
 WIN = 26  # ~6 months of weekly observations
-sig_w = stdev(rets[-WIN:])            # weekly sigma
+# A week still in progress (last row Mon-Wed) is not a weekly return: leave it out of the volatility window.
+partial = datetime.date.fromisoformat(dates[-1]).weekday() < 4
+weekly_rets = rets[:-1] if partial else rets
+sig_w = stdev(weekly_rets[-WIN:])     # weekly sigma
 sig_ann = sig_w * math.sqrt(52.0)     # annualised
-sig_w_2y = stdev(rets)                # full-sample weekly sigma (context)
+sig_w_2y = stdev(weekly_rets)                # full-sample weekly sigma (context)
 
 # ---------- probability cone around the market forward ----------
 F = m3[-1]          # LME 3-month official = market baseline
@@ -107,15 +110,15 @@ def signals_at(i):
 HB = 13  # forward horizon in weeks (~1 quarter)
 START = 20  # need 20 weeks of MA history
 hits = tot = 0
+ups_scored = 0
 bull_h = bull_t = bear_h = bear_t = 0
-ups = 0
 for i in range(START, N - HB):
     sc, si, sm, *_ = signals_at(i)
     score = sc + si + sm
     fwd = m3[i + HB] - m3[i]
-    if fwd > 0: ups += 1
     if score == 0: continue
     tot += 1
+    if fwd > 0: ups_scored += 1
     ok = (score > 0 and fwd > 0) or (score < 0 and fwd < 0)
     hits += 1 if ok else 0
     if score > 0:
@@ -123,9 +126,8 @@ for i in range(START, N - HB):
     else:
         bear_t += 1; bear_h += 1 if fwd < 0 else 0
 
-base_n = N - HB - START
 hit_rate = round(100.0 * hits / tot, 1) if tot else None
-base_rate = round(100.0 * ups / base_n, 1) if base_n > 0 else None
+base_rate = round(100.0 * ups_scored / tot, 1) if tot else None   # same weeks as hit_rate
 
 # conditional mean forward return by score sign — the proper test under a trending sample
 def _cond(sign):
@@ -174,8 +176,8 @@ for j in range(max(START, N - 52), N):
     score_hist.append({"date": dates[j], "score": a + b + c, "price": m3[j]})
 
 out = {
-    "as_of": H.get("updated"),
-    "basis": "LME official prices via Westmetall. Baseline = LME 3-month official (a traded market price). Range = random-walk cone from realized volatility. Driver score = 3 transparent rules, hit rate measured on history.",
+    "as_of": dates[-1],   # date of the last price, not of the run
+    "basis": "LME official prices via Westmetall. Baseline = LME 3-month official (a traded market price). The central line holds that price flat (an assumption, not a quote for later dates). Range = random-walk cone from realized volatility. Driver score = 3 transparent rules, hit rate measured on history.",
     "source": H.get("source"),
     "spot_cash": round(SPOT, 1),
     "forward_3m": round(F, 1),

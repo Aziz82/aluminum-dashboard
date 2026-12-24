@@ -13,12 +13,19 @@ try:
     import subprocess
     _r = subprocess.run(["python3", os.path.join(eng, "forward_model.py"), eng],
                         capture_output=True, text=True, timeout=120)
-    print("forward_model:", "ok" if _r.returncode == 0 else "FAILED\n" + (_r.stderr or "")[:500])
-except Exception as _e:
-    print("forward_model skipped:", _e)
+    if _r.returncode != 0:
+        sys.exit("forward_model FAILED - not building\n" + (_r.stderr or "")[:800])
+    print("forward_model: ok")
+except subprocess.TimeoutExpired as _e:
+    sys.exit("forward_model timed out - not building: %s" % _e)
 
 D = json.load(open(os.path.join(eng, "market_data.json"), encoding="utf-8"))
 wkp = os.path.join(eng, "weekly_data.json")
+_mh = D.get("metals_history") or {}
+_bad = ["%s has %d points" % (k, len(v)) for k, v in _mh.items() if k != "labels" and isinstance(v, list)
+        and len(v) != len(_mh.get("labels") or [])]
+if _bad:
+    sys.exit("metals_history: %d labels but %s - not building" % (len(_mh.get("labels") or []), ", ".join(_bad)))
 D["weekly"] = json.load(open(wkp, encoding="utf-8")) if os.path.exists(wkp) else None
 def _tone(s):
     s = str(s).lower()
@@ -40,39 +47,13 @@ _hist = _hist[-30:]
 json.dump(_hist, open(_hp, "w", encoding="utf-8"))
 D.setdefault("outlook", {})["sentiment_history"] = _hist
 
-# --- EW guardrail: enforce the REAL latest LME 3M price as the 'now' anchor ---
-# Prevents the daily AI re-analysis from drifting the current price / inventing a 'now' point.
-# Historical wave pivots are locked; anything at/after now_x is treated as projection, not history.
-try:
-    _ls = D.get("lme_series") or []
-    _cur3m = _ls[0][2] if _ls and len(_ls[0]) > 2 else None
-    if _cur3m is not None:
-        for _k in ("long_term", "short_term"):
-            _P = (D.get("ew") or {}).get(_k)
-            if not isinstance(_P, dict):
-                continue
-            _nx = _P.get("now_x")
-            _P["now_p"] = _cur3m  # real current price, engine-injected
-            if _nx is not None:
-                if isinstance(_P.get("waves"), list):
-                    _P["waves"] = [w for w in _P["waves"] if w.get("t", 0) < _nx - 1e-9]
-                if isinstance(_P.get("line"), list):
-                    _P["line"] = [pt for pt in _P["line"] if pt and pt[0] < _nx - 1e-9]
-                if isinstance(_P.get("proj"), dict):
-                    for _kk, _arr in _P["proj"].items():
-                        if _arr:
-                            _arr[0] = [_nx, _cur3m]
-            if isinstance(_P.get("annos"), list):
-                _P["annos"] = [a for a in _P["annos"] if "now" not in str(a.get("text", "")).lower()]
-except Exception as _e:
-    print("EW guardrail skipped:", _e)
-
-D["generated"] = datetime.datetime.now().strftime("%Y-%m-%dT%H:%M")
+# Riyadh is UTC+3 all year (no daylight saving); never label the machine's local clock as Riyadh time.
+D["generated"] = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).strftime("%Y-%m-%dT%H:%M")
 
 # --- v2 (2026-07-22): emit the NEW React dashboard schema (camelCase contract) ---
 # The site is now a built React SPA that reads a camelCase data.json. We keep the
-# full snake_case pipeline above (refresh, sentiment history, EW now-price guardrail)
-# untouched, then transform the enriched dict into the new contract as the final step.
+# full snake_case pipeline above (refresh, sentiment history)
+# intact, then transform the enriched dict into the new contract as the final step.
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from schema_v2 import to_dashboard  # noqa: E402
 _out = to_dashboard(D)

@@ -62,7 +62,7 @@ catch (e) { /* boot code may touch the DOM; SECTIONS is what matters */ }
 const S = globalThis.__S;
 if (!S || !S.length) { console.log('FATAL: SECTIONS not exposed — shell structure changed?'); process.exit(2); }
 
-const NAMES = ['Overview', 'Markets', 'Premiums', 'Alumina & Inputs', 'Macro', 'Outlook', 'Earning', 'Sources'];
+const NAMES = ['Overview', 'Markets', 'Premiums', 'Alumina & Inputs', 'Macro', 'Outlook', 'Earnings', 'Sources'];
 const res = S.map((fn, i) => {
   const name = NAMES[i] || ('section ' + i);
   try {
