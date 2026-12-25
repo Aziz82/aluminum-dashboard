@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-24",
+  "report_date": "2026-12-25",
   "kpi_cards": [
     {
       "label": "LME CASH ($/t)",
@@ -69,7 +69,7 @@
       "cur": 255,
       "prev": 395,
       "avg": null,
-      "src": "Quarterly contract premium for Japan, Q4 2026, against $395/t in Q3. Q1 2027 is not settled; offers are $195-220/t. As of 24 Dec 2026, S&P Global and SMM.",
+      "src": "Quarterly contract premium for Japan, Q4 2026, against $395/t in Q3. Q1 2027 is not settled; offers are $195-220/t. As of 25 Dec 2026, S&P Global and SMM.",
       "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/101326-japanese-q4-aluminum-premium-falls-35-to-255mt-cif-japan"
     },
     {
@@ -116,26 +116,26 @@
   "macro": [
     {
       "name": "Brent crude ($/bbl)",
-      "value": "90.65",
-      "day": "-3.46% on 23 December",
-      "note": "Brent (February contract) closed 3.5% lower at $90.65, from $93.90. Lower oil eases freight and carbon input costs. As of 23 Dec 2026, ICE via TradingView; the same close is shown by Trading Economics.",
-      "day_pct": -3.46,
+      "value": "88.22",
+      "day": "little changed on 24 December",
+      "note": "ICE Brent February futures settled at $88.22 on 24 December, from $88.45. Trading Economics quotes about $90.5-90.8 on another basis. As of 24 Dec 2026, ICE via TradingView.",
+      "day_pct": null,
       "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
     },
     {
       "name": "European gas TTF (EUR/MWh)",
-      "value": "66.51",
-      "day": "-5.12% on 23 December",
-      "note": "Dutch gas (January contract) closed 5.1% lower at EUR 66.51, from EUR 70.09. EU storage was 55.2% full on 22 December. As of 23 Dec 2026, ICE via TradingView; Trading Economics.",
-      "day_pct": -5.12,
+      "value": "63.84",
+      "day": "-4.01% on 24 December",
+      "note": "Dutch gas front-month futures closed 4.0% lower at EUR 63.84/MWh, from EUR 66.51. Lower gas prices ease European smelter power costs. As of 24 Dec 2026, ICE via TradingView.",
+      "day_pct": -4.01,
       "url": "https://tradingeconomics.com/commodity/eu-natural-gas"
     },
     {
       "name": "US dollar index (DXY)",
-      "value": "106.35",
-      "day": "+0.21% on 23 December",
-      "note": "The dollar index closed at 106.35, from 106.13; Trading Economics shows 106.37. A stronger dollar makes dollar-priced metal dearer for buyers in other currencies. As of 23 Dec 2026, TradingView.",
-      "day_pct": 0.21,
+      "value": "106.12",
+      "day": "-0.22% on 24 December",
+      "note": "The dollar index closed at 106.12, from 106.35. A stronger dollar makes dollar-priced metal dearer for buyers in other currencies. As of 24 Dec 2026, TradingView.",
+      "day_pct": -0.22,
       "url": "https://tradingeconomics.com/united-states/currency"
     },
     {
@@ -148,12 +148,12 @@
     },
     {
       "name": "US 10-year Treasury yield (%)",
-      "value": "5.02",
-      "day": "little changed (-0.2 bp) on 23 December",
-      "note": "The yield was almost unchanged at 5.02%. High yields raise the cost of financing metal stocks. As of 23 Dec 2026, TradingView; Trading Economics.",
-      "day_pct": -0.04,
+      "value": "5.03",
+      "day": "+1.0 bp on 24 December",
+      "note": "The yield rose 1 bp to 5.03%, from 5.02%. High yields raise the cost of financing metal stocks. As of 24 Dec 2026, TradingView.",
+      "day_pct": 0.2,
       "url": "https://tradingeconomics.com/united-states/government-bond-yield",
-      "change_bp": -0.2
+      "change_bp": 1.0
     }
   ],
   "macro_events": [
@@ -308,6 +308,12 @@
   "net_read": "Three-month aluminum is at $2,669, held down by expected 2027 supply and a strong dollar. The $101 cash premium shows prompt metal is still tight. As of 23 Dec 2026, Westmetall.",
   "feed": [
     {
+      "when": "Thu 24-Dec-2026",
+      "impact": "Positive",
+      "text": "Gulf of Oman: UKMTO reported two attacks on tankers off Oman; two crew missing (Al Jazeera).",
+      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+    },
+    {
       "when": "Wed 23-Dec-2026",
       "impact": "Negative",
       "text": "US PCE inflation: November headline 3.8% and core 3.4% on the year, above the Fed's 2% target (Trading Economics).",
@@ -346,6 +352,42 @@
   ],
   "news": [
     {
+      "theme": "Hormuz",
+      "horizon": "Immediate",
+      "impact": "Bullish",
+      "ts": "2026-12-24",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+      "headline": "UKMTO reported two attacks on tankers off Oman on 24 December; two Indian crew are missing. Gulf supply risk stays high."
+    },
+    {
+      "theme": "China",
+      "horizon": "Near-term",
+      "impact": "Bearish",
+      "ts": "2026-12-24",
+      "source": "SMM",
+      "url": "https://news.metal.com/newscontent/Q2SFP5KOE2EH2DIHLUX2RHAMQW7B2WHYHDGD6HI-december-24-2026-aluminum-ingot-smm-data",
+      "headline": "China's aluminum ingot social inventory rose 12,000 t in a week to 429,000 t on 24 December, SMM data show."
+    },
+    {
+      "theme": "India",
+      "horizon": "0-6 months",
+      "impact": "Mixed",
+      "ts": "2026-12-24",
+      "source": "AL Circle",
+      "url": "https://www.alcircle.com/news/vedanta-aluminium-clears-34bn-buyback-for-primary-aluminium-production-122499",
+      "headline": "Vedanta Aluminium Metal approved a buyback of up to INR 34 billion at INR 425 a share, its first since listing in June."
+    },
+    {
+      "theme": "Europe",
+      "horizon": "1-3 years",
+      "impact": "Mixed",
+      "ts": "2026-12-24",
+      "source": "AL Circle",
+      "url": "https://www.alcircle.com/news/montenegro-plans-2-4b-ai-data-centre-at-former-aluminium-smelter-site-with-240-mw-capacity-122507",
+      "headline": "Montenegro plans a EUR 2.4 billion, 240 MW data center on the former KAP smelter site in Podgorica."
+    },
+    {
       "theme": "LME",
       "horizon": "Immediate",
       "impact": "Bearish",
@@ -362,15 +404,6 @@
       "source": "Reuters via Business Recorder",
       "url": "https://brecorder.com/news/40454999/aluminium-slumps-to-nearly-15-month-low-as-surplus-looms",
       "headline": "LME aluminum stocks rose to 223,925 t on 23 December, the highest since 18 November, after 5,975 t arrived in Trieste, Italy."
-    },
-    {
-      "theme": "China",
-      "horizon": "Near-term",
-      "impact": "Bearish",
-      "ts": "2026-12-24",
-      "source": "SMM",
-      "url": "https://news.metal.com/newscontent/JCHUTQMI3ZDWGM5ASW7JUTPLLUBNAZD35APDUUI-chinas-aluminum-ingot-inventory-rises-on-december-24",
-      "headline": "China's aluminum ingot social inventory rose again to the 420,000 t range on 24 December."
     },
     {
       "theme": "M&A / Europe",
@@ -443,33 +476,6 @@
       "source": "gCaptain",
       "url": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/",
       "headline": "Three more ships were attacked around the Strait of Hormuz from 20 December, two tankers and a bulk carrier."
-    },
-    {
-      "theme": "LME / Market structure",
-      "horizon": "0-3 months",
-      "impact": "Mixed",
-      "ts": "2026-12-21",
-      "source": "AL Circle",
-      "url": "https://www.alcircle.com/news/european-aluminium-urges-lme-review-of-primary-aluminium-price-spreads-122438",
-      "headline": "European Aluminium asked the LME on 17 December to assess whether market concentration is driving extreme cash premiums."
-    },
-    {
-      "theme": "Sanctions / Alumina",
-      "horizon": "0-6 months",
-      "impact": "Mixed",
-      "ts": "2026-12-19",
-      "source": "AL Circle",
-      "url": "https://www.alcircle.com/news/aughinish-aluminas-180m-pre-tax-reversal-coincides-with-new-eu-export-reporting-rules-122420",
-      "headline": "The EU's 22nd sanctions package, adopted on 17 December, requires quarterly reporting of alumina sales to Russia."
-    },
-    {
-      "theme": "Alumina / India",
-      "horizon": "Near-term",
-      "impact": "Bullish",
-      "ts": "2026-12-18",
-      "source": "AL Circle",
-      "url": "https://www.alcircle.com/news/vedantas-alumina-refinery-has-only-two-days-of-bauxite-inventory-remaining-in-talks-to-resolve-supply-constraint-122406",
-      "headline": "Vedanta's Lanjigarh refinery had one to two days of bauxite stock on 14 December; the company is negotiating fresh supply with Odisha."
     }
   ],
   "earnings": [
@@ -1489,11 +1495,35 @@
     [
       "AL Circle - Japan premiums through 2026",
       "https://www.alcircle.com/news/japans-aluminium-premiums-climb-in-first-three-quarters-of-2026-before-q4-decline-121604"
+    ],
+    [
+      "Al Jazeera - Tankers struck off Oman (24 Dec 2026)",
+      "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+    ],
+    [
+      "SMM - Aluminum ingot social inventory (24 Dec 2026)",
+      "https://news.metal.com/newscontent/Q2SFP5KOE2EH2DIHLUX2RHAMQW7B2WHYHDGD6HI-december-24-2026-aluminum-ingot-smm-data"
+    ],
+    [
+      "AL Circle - Vedanta Aluminium buyback (24 Dec 2026)",
+      "https://www.alcircle.com/news/vedanta-aluminium-clears-34bn-buyback-for-primary-aluminium-production-122499"
+    ],
+    [
+      "AL Circle - Montenegro data center at former smelter (24 Dec 2026)",
+      "https://www.alcircle.com/news/montenegro-plans-2-4b-ai-data-centre-at-former-aluminium-smelter-site-with-240-mw-capacity-122507"
+    ],
+    [
+      "TradingView - ICE Brent futures",
+      "https://www.tradingview.com/symbols/ICEEUR-BRN1!/"
+    ],
+    [
+      "TradingView - Dutch TTF futures",
+      "https://www.tradingview.com/symbols/ICEENDEX-TFM1!/"
     ]
   ],
   "caveats": [
-    "LME prices and stocks are the official figures for Wed 23 Dec 2026, published by Westmetall. The LME is closed on 25 and 28 December and on 1 January.",
-    "LME averages are monthly means of official prices for November 2026, the last complete month.",
+    "LME prices and stocks are the official figures for Wed 23 Dec 2026, from Westmetall. The LME set 24 December prices, but Westmetall had not posted them when checked on 25 December.",
+    "LME averages are monthly means of official prices for November 2026, the last complete month. The LME is closed on 25 and 28 December and on 1 January.",
     "Backwardation means cash is above the three-month price. Contango means cash is below it.",
     "Premiums, alumina, raw materials and freight are assessed weekly, monthly or quarterly. Each row shows its own date and may be older than the LME price.",
     "Oil, gas, currency and bond figures from Trading Economics are market reference quotes, not official settlements.",
@@ -1723,12 +1753,12 @@
       },
       {
         "title": "Strait of Hormuz attacks",
-        "risk": "The Joint Maritime Information Center counted 12 vessels struck in the strait since 1 December, with two more to be added. As of 21 Dec 2026, gCaptain.",
+        "risk": "UKMTO reported two attacks on or near tankers off Oman on 24 December; two crew of the MT Al Tarf are missing. As of 24 Dec 2026, Al Jazeera.",
         "likelihood": "High",
         "impact": "High",
         "trend": "up",
-        "url": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/",
-        "as_of": "2026-12-21"
+        "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+        "as_of": "2026-12-24"
       },
       {
         "title": "LME squeeze and benchmark trust",
@@ -1814,7 +1844,7 @@
         "date": "Pending (talks through December)",
         "date_iso": "2026-12-31",
         "impact": "High",
-        "event": "Q1 2027 Japan (MJP) premium: offers of $195-220/t against $255/t in Q4. No settlement found as of 24 December.",
+        "event": "Q1 2027 Japan (MJP) premium: offers of $195-220/t against $255/t in Q4. No settlement found as of 25 December.",
         "url": "https://www.alcircle.com/news/japan-aluminium-premium-talks-begin-with-q1-2027-offers-down-up-to-24-from-previous-quarter-122204",
         "status": "upcoming"
       },
@@ -4726,12 +4756,12 @@
     "https://www.spglobal.com/energy/en/news-research/latest-news/metals/101326-japanese-q4-aluminum-premium-falls-35-to-255mt-cif-japan"
   ],
   "so_what": {
-    "line": "LME three-month aluminum fell to $2,669 on 23 December, matching its 2026 low, as warehouse stock rose 5,600 t. Cash metal still costs $101 more than three-month metal.",
+    "line": "LME aluminum's latest published official is still 23 December: three-month $2,669, level with its 2026 low, with warehouse stock up 5,600 t.",
     "points": [
       "Price: cash settled at $2,770 and three-month at $2,669, down $10 and $26.50 on the day. Both equal their 15 December levels. Aluminum had the largest daily fall of the five base metals.",
       "Supply: LME stock rose to 223,925 t, 15,250 t above its 14 December low. The cash premium over three-month widened to $101 from $84.50, but stays below the November average of $160.57.",
-      "Premiums: the US Midwest premium was about 86 cents/lb on 10 December, down 10.4% in a week. Producers offered Japan $195-220/t for Q1 2027, against $255 in Q4. No settlement was found by 24 December.",
-      "Watch: a three-month official below $2,669 would be a new 2026 low. UK bank holidays on 25 and 28 December will thin trading. Brent fell 3.5% to $90.65 on 23 December."
+      "Premiums: the US Midwest premium was about 86 cents/lb on 10 December, down 10.4% in a week. Producers offered Japan $195-220/t for Q1 2027, against $255 in Q4. No settlement was found by 25 December.",
+      "Watch: a three-month official below $2,669 would be a new 2026 low. The LME is closed on 25 and 28 December. Two tankers were attacked off Oman on 24 December."
     ]
   },
   "forward": {
