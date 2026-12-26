@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-25",
+  "report_date": "2026-12-26",
   "kpi_cards": [
     {
       "label": "LME CASH ($/t)",
@@ -69,7 +69,7 @@
       "cur": 255,
       "prev": 395,
       "avg": null,
-      "src": "Quarterly contract premium for Japan, Q4 2026, against $395/t in Q3. Q1 2027 is not settled; offers are $195-220/t. As of 25 Dec 2026, S&P Global and SMM.",
+      "src": "Quarterly contract premium for Japan, Q4 2026, against $395/t in Q3. Q1 2027 is not settled; offers are $195-220/t. As of 26 Dec 2026, S&P Global and SMM.",
       "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/101326-japanese-q4-aluminum-premium-falls-35-to-255mt-cif-japan"
     },
     {
@@ -352,6 +352,24 @@
   ],
   "news": [
     {
+      "theme": "China",
+      "horizon": "Immediate",
+      "impact": "Bearish",
+      "ts": "2026-12-25",
+      "source": "SMM",
+      "url": "https://news.metal.com/newscontent/TEDX7Z4EALJ65IYIEMJSQJPE4SJ6OTMHB3POV2Y-futures-break-previous-low-again-market-confidence-remains-subdued-smm-south-china-spot-aluminum-daily-review",
+      "headline": "SHFE aluminum's January contract broke below its previous low on 25 December; Foshan spot traded at a 90-130 yuan/t premium, SMM said."
+    },
+    {
+      "theme": "China",
+      "horizon": "0-6 months",
+      "impact": "Mixed",
+      "ts": "2026-12-25",
+      "source": "SMM",
+      "url": "https://news.metal.com/newscontent/DMURIY7PJG6ATZMXABCLXG4LDCFAT2FZGKLVGYA-jiangyin-jiangsu-to-approve-aluminum-semis-safety-and-environmental-upgrade-project-aluminum-billet-capacity-cut",
+      "headline": "Jiangyin Donghua plans to cut its aluminum billet capacity to 85,000 t/yr from 105,000 t/yr under an equipment upgrade, SMM reported."
+    },
+    {
       "theme": "Hormuz",
       "horizon": "Immediate",
       "impact": "Bullish",
@@ -458,24 +476,6 @@
       "source": "AL Circle",
       "url": "https://www.alcircle.com/news/chinas-alumina-imports-cross-3-4mt-as-australia-and-indonesia-feed-the-largest-aluminium-market-122461",
       "headline": "China imported 3.43 Mt of alumina in January-November, up 253.5% on the year, mostly from Australia and Indonesia."
-    },
-    {
-      "theme": "China / Trade",
-      "horizon": "Near-term",
-      "impact": "Bullish",
-      "ts": "2026-12-21",
-      "source": "SMM",
-      "url": "https://news.metal.com/newscontent/JCVF6WTWKN4ENRY5AHGQPB7YJLXFUWB2FEMFWZQ-domestic-primary-aluminum-imports-rise-exports-fall-in-november-2026",
-      "headline": "China's primary aluminum imports rose 29.3% on the year to about 190,000 t in November; exports fell 40.5% to about 32,000 t."
-    },
-    {
-      "theme": "Hormuz",
-      "horizon": "Immediate",
-      "impact": "Bullish",
-      "ts": "2026-12-21",
-      "source": "gCaptain",
-      "url": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/",
-      "headline": "Three more ships were attacked around the Strait of Hormuz from 20 December, two tankers and a bulk carrier."
     }
   ],
   "earnings": [
@@ -1519,10 +1519,18 @@
     [
       "TradingView - Dutch TTF futures",
       "https://www.tradingview.com/symbols/ICEENDEX-TFM1!/"
+    ],
+    [
+      "SMM - South China spot aluminum review (25 Dec 2026)",
+      "https://news.metal.com/newscontent/TEDX7Z4EALJ65IYIEMJSQJPE4SJ6OTMHB3POV2Y-futures-break-previous-low-again-market-confidence-remains-subdued-smm-south-china-spot-aluminum-daily-review"
+    ],
+    [
+      "SMM - Jiangyin billet capacity cut (25 Dec 2026)",
+      "https://news.metal.com/newscontent/DMURIY7PJG6ATZMXABCLXG4LDCFAT2FZGKLVGYA-jiangyin-jiangsu-to-approve-aluminum-semis-safety-and-environmental-upgrade-project-aluminum-billet-capacity-cut"
     ]
   ],
   "caveats": [
-    "LME prices and stocks are the official figures for Wed 23 Dec 2026, from Westmetall. The LME set 24 December prices, but Westmetall had not posted them when checked on 25 December.",
+    "LME prices and stocks are the official figures for Wed 23 Dec 2026, from Westmetall. The LME set 24 December prices, but Westmetall had not posted them when checked on 26 December.",
     "LME averages are monthly means of official prices for November 2026, the last complete month. The LME is closed on 25 and 28 December and on 1 January.",
     "Backwardation means cash is above the three-month price. Contango means cash is below it.",
     "Premiums, alumina, raw materials and freight are assessed weekly, monthly or quarterly. Each row shows its own date and may be older than the LME price.",
@@ -1844,7 +1852,7 @@
         "date": "Pending (talks through December)",
         "date_iso": "2026-12-31",
         "impact": "High",
-        "event": "Q1 2027 Japan (MJP) premium: offers of $195-220/t against $255/t in Q4. No settlement found as of 25 December.",
+        "event": "Q1 2027 Japan (MJP) premium: offers of $195-220/t against $255/t in Q4. No settlement found as of 26 December.",
         "url": "https://www.alcircle.com/news/japan-aluminium-premium-talks-begin-with-q1-2027-offers-down-up-to-24-from-previous-quarter-122204",
         "status": "upcoming"
       },
@@ -4760,7 +4768,7 @@
     "points": [
       "Price: cash settled at $2,770 and three-month at $2,669, down $10 and $26.50 on the day. Both equal their 15 December levels. Aluminum had the largest daily fall of the five base metals.",
       "Supply: LME stock rose to 223,925 t, 15,250 t above its 14 December low. The cash premium over three-month widened to $101 from $84.50, but stays below the November average of $160.57.",
-      "Premiums: the US Midwest premium was about 86 cents/lb on 10 December, down 10.4% in a week. Producers offered Japan $195-220/t for Q1 2027, against $255 in Q4. No settlement was found by 25 December.",
+      "Premiums: the US Midwest premium was about 86 cents/lb on 10 December, down 10.4% in a week. Producers offered Japan $195-220/t for Q1 2027, against $255 in Q4. No settlement was found by 26 December.",
       "Watch: a three-month official below $2,669 would be a new 2026 low. The LME is closed on 25 and 28 December. Two tankers were attacked off Oman on 24 December."
     ]
   },
