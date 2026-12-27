@@ -550,10 +550,10 @@ const SECTIONS=[
   const hasP=arr(D.premiums.regional).some(r=>r.prev!=null);
   const reg=table(`<th>Region / instrument</th><th class="num">Premium $/t</th>${hasP?'<th class="num">Previous</th>':''}<th class="num">Change</th><th>Basis</th>`,
    D.premiums.regional.map(r=>`<tr><td style="min-width:130px"><b>${esc(r.region)}</b></td><td class="num">${r.premium==null?'—<div class="muted" style="font-size:11px">No public source</div>':`<b>${fmt(r.premium,1)}</b>`}</td>${hasP?`<td class="num">${fmt(r.prev,1)}</td>`:''}
-    <td class="num ${cls(r.change)}">${signed(r.change,1)}</td><td class="note">${xp(r.basis,3)}</td></tr>`).join(''));
+    <td class="num ${cls(r.change)}">${signed(r.change,1)}</td><td class="note">${xp(r.basis,3)}<span class="src">${link(r.url,'Source')}</span></td></tr>`).join(''));
   const set=arr(D.premiums.settlements), cols=[...new Set(set.flatMap(r=>Object.keys(r)))].filter(x=>x!=='quarter'&&set.some(r=>r[x]!=null));
   const sett=table('<th>Quarter</th>'+cols.map(c=>`<th class="num">${esc(c)}</th>`).join(''),set.map(r=>`<tr><td><b>${esc(r.quarter)}</b></td>${cols.map(c=>`<td class="num">${fmt(r[c],1)}</td>`).join('')}</tr>`).join(''),'fit');
-  const tar=table('<th>Region</th><th class="num">Rate</th><th>Instrument and note</th>',arr(D.premiums.tariffs).map(t=>`<tr><td><b>${esc(t.region)}</b></td><td class="num" style="white-space:normal"><b>${esc(t.rate)}</b></td><td>${esc(t.instrument)}<div class="note">${prose(t.note)}</div></td></tr>`).join(''),'');
+  const tar=table('<th>Region</th><th class="num">Rate</th><th>Instrument and note</th>',arr(D.premiums.tariffs).map(t=>`<tr><td><b>${esc(t.region)}</b></td><td class="num" style="white-space:normal"><b>${esc(t.rate)}</b></td><td>${esc(t.instrument)}<div class="note">${prose(t.note)}</div><span class="src">${link(t.url,'Source')}</span></td></tr>`).join(''),'');
   const drv=`<ul class="news">`+arr(D.premiums.drivers).map(x=>`<li>${xp(x.text||x,3)}<span class="src">${link(x.url,'Source')}</span></li>`).join('')+`</ul>`;
   return panel('Regional Premiums',reg,'each at its own assessment date')+
    `<div class="grid2">`+panel('Quarterly Settlements',sett,'MJP, Japan quarterly')+panel('Tariffs and Policy',tar)+`</div>`+panel('Premium Drivers',drv);
@@ -562,12 +562,12 @@ const SECTIONS=[
  ()=>{
   const unit=u=>String(u||'').replace(/^[-—]$/,'').replace(/^Y\//,'CNY/');
   const val=r=>r.value==null&&!/^contract$/i.test(r.value_text||'')&&!r.value_text?'—<div class="muted" style="font-size:11px">No public source</div>':r.value_text?(/^contract$/i.test(r.value_text)?'—<div class="muted" style="font-size:11px">Contract pricing; no public source</div>':`<b>${esc(r.value_text)}</b> <span class="muted">${esc(unit(r.unit))}</span>`):r.value==null?'—<div class="muted" style="font-size:11px">No public source</div>':`<b>${fmt(r.value,1)}</b> <span class="muted">${esc(unit(r.unit))}</span>`;
-  const pr=table('<th>Assessment</th><th class="num">Value</th><th>Note</th>',D.alumina.prices.map(r=>`<tr><td style="min-width:140px"><b>${esc(r.label)}</b></td><td class="num">${val(r)}</td><td class="note">${xp(r.note,3)}</td></tr>`).join(''));
+  const pr=table('<th>Assessment</th><th class="num">Value</th><th>Note</th>',D.alumina.prices.map(r=>`<tr><td style="min-width:140px"><b>${esc(r.label)}</b></td><td class="num">${val(r)}</td><td class="note">${xp(r.note,3)}<span class="src">${link(r.url,'Source')}</span></td></tr>`).join(''));
   const trend=r=>{const h=arr(r.hist).filter(p=>isNum(p[1])); if(h.length<2)return '<span class="muted">—</span>';
     const q=isNum(r.value)&&r.value?h[h.length-1][1]/r.value:1;
     if(q>2||q<.5)return '<span class="muted">History is on a different price basis</span>';
     return spark(h.map(p=>p[1]),80,22,true)+`<div class="muted" style="font-size:10.5px;white-space:nowrap">${esc(h[0][0])} to ${esc(h[h.length-1][0])}</div>`;};
-  const it=table('<th>Input</th><th class="num">Value</th><th>Trend</th><th>Note</th>',D.inputs.items.map(r=>`<tr><td style="min-width:130px"><b>${esc(r.label)}</b></td><td class="num" style="white-space:normal;min-width:110px">${val(r)}</td><td style="min-width:100px">${trend(r)}</td><td class="note">${xp(r.note,3)}</td></tr>`).join(''));
+  const it=table('<th>Input</th><th class="num">Value</th><th>Trend</th><th>Note</th>',D.inputs.items.map(r=>`<tr><td style="min-width:130px"><b>${esc(r.label)}</b></td><td class="num" style="white-space:normal;min-width:110px">${val(r)}</td><td style="min-width:100px">${trend(r)}</td><td class="note">${xp(r.note,3)}<span class="src">${link(r.url,'Source')}</span></td></tr>`).join(''));
   const word={red:'High concern',amber:'Watch',green:'Normal'};
   const hasV=arr(D.inputs.logistics).some(r=>r.value);
   const lg=table(`<th>Route / cost line</th><th>Status</th>${hasV?'<th>Latest reading</th>':''}<th>Note</th>`,D.inputs.logistics.map(r=>`<tr><td style="min-width:130px"><b>${esc(r.label)}</b></td><td style="white-space:nowrap">${r.status?`<span class="dot ${escRaw(r.status)}"></span>${esc(word[r.status]||r.status)}`:'—'}</td>${hasV?`<td style="min-width:180px">${r.value?xp(r.value,3):'—'}</td>`:''}<td class="note">${xp(r.note,3)}<span class="src">${link(r.url,'Source')}</span></td></tr>`).join(''));
@@ -578,7 +578,7 @@ const SECTIONS=[
  ()=>{
   const rows=D.macro.row.map(r=>{const fx=/eur\/?usd/i.test(r.label), mv=macroMove(r);
     return `<tr><td style="min-width:120px"><b>${esc(r.label)}</b></td><td class="num"><b>${fmt(r.value,fx?4:2)}</b> <span class="muted">${esc(r.unit||'')}</span></td>
-    <td class="num ${cls(mv.d)}">${esc(mv.t)}</td><td class="note">${xp(r.note,3)}</td></tr>`;}).join('');
+    <td class="num ${cls(mv.d)}">${esc(mv.t)}</td><td class="note">${xp(r.note,3)}<span class="src">${link(r.url,'Source')}</span></td></tr>`;}).join('');
   const ev=arr(D.macro.events).map(e=>typeof e==='string'?`<li>${xp(e,3)}</li>`:`<li><b>${esc(e.date||'')}</b>${lc(e.importance)==='high'?' <span class="pill">High importance</span>':''}${xp(e.note||e.event||'',3)}</li>`).join('');
   return panel('Macro Board',table('<th>Series</th><th class="num">Level</th><th class="num">Day</th><th>Read</th>',rows))+panel('Macro Events',`<ul class="news">${ev}</ul>`);
  },
