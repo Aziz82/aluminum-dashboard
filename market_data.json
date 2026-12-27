@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-26",
+  "report_date": "2026-12-27",
   "kpi_cards": [
     {
       "label": "LME CASH ($/t)",
@@ -69,7 +69,7 @@
       "cur": 255,
       "prev": 395,
       "avg": null,
-      "src": "Quarterly contract premium for Japan, Q4 2026, against $395/t in Q3. Q1 2027 is not settled; offers are $195-220/t. As of 26 Dec 2026, S&P Global and SMM.",
+      "src": "Quarterly contract premium for Japan, Q4 2026, against $395/t in Q3. South32 agreed the first Q1 2027 deal at $125/t on 25 December. As of 25 Dec 2026, S&P Global and SMM.",
       "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/101326-japanese-q4-aluminum-premium-falls-35-to-255mt-cif-japan"
     },
     {
@@ -308,6 +308,18 @@
   "net_read": "Three-month aluminum is at $2,669, held down by expected 2027 supply and a strong dollar. The $101 cash premium shows prompt metal is still tight. As of 23 Dec 2026, Westmetall.",
   "feed": [
     {
+      "when": "Sat 26-Dec-2026",
+      "impact": "Positive",
+      "text": "Strait of Hormuz: Iran's military said four tankers hit mines near the strait; Reuters could not verify (Pakistan Today).",
+      "url": "https://www.pakistantoday.com.pk/2026/12/26/four-tankers-caught-fire-after-hitting-mines-near-strait-of-hormuz"
+    },
+    {
+      "when": "Thu 24-Dec-2026",
+      "impact": "Mixed",
+      "text": "LME measures: aluminum backwardation cap and deferral limit cut to 0.25% of cash, effective immediately (Reuters via Kitco).",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/lme-further-cuts-aluminum-backwardation-cap-response-squeeze"
+    },
+    {
       "when": "Thu 24-Dec-2026",
       "impact": "Positive",
       "text": "Gulf of Oman: UKMTO reported two attacks on tankers off Oman; two crew missing (Al Jazeera).",
@@ -351,6 +363,33 @@
     }
   ],
   "news": [
+    {
+      "theme": "Geopolitics",
+      "horizon": "Immediate",
+      "impact": "Bullish",
+      "ts": "2026-12-26",
+      "source": "Pakistan Today",
+      "url": "https://www.pakistantoday.com.pk/2026/12/26/four-tankers-caught-fire-after-hitting-mines-near-strait-of-hormuz",
+      "headline": "Iran's military said four tankers hit mines and caught fire near the Strait of Hormuz on 25-26 December; Reuters could not verify the reports."
+    },
+    {
+      "theme": "Premiums",
+      "horizon": "0-3 months",
+      "impact": "Bearish",
+      "ts": "2026-12-25",
+      "source": "SMM",
+      "url": "https://news.metal.com/newscontent/SKNUYFM45FGII4RZMHKCISDLOW2J7JUPWJFOZUI-smm-flash-news-s32-concludes-q1-2027-cif-mjp-deal-at-usd-125t",
+      "headline": "South32 agreed a Q1 2027 Japan (MJP) premium of $125/t, down from $255/t in Q4; other producers had not settled, SMM said."
+    },
+    {
+      "theme": "LME",
+      "horizon": "Immediate",
+      "impact": "Mixed",
+      "ts": "2026-12-24",
+      "source": "Reuters via Kitco",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/lme-further-cuts-aluminum-backwardation-cap-response-squeeze",
+      "headline": "The LME cut its aluminum backwardation cap and delivery deferral limit to 0.25% of cash on 24 December, its fourth step in a month."
+    },
     {
       "theme": "China",
       "horizon": "Immediate",
@@ -449,33 +488,6 @@
       "source": "Trading Economics",
       "url": "https://tradingeconomics.com/united-states/currency",
       "headline": "US core PCE inflation hit a three-year high of 3.4% in November; markets price about an 85% chance of a January Fed rate increase."
-    },
-    {
-      "theme": "LME / Market structure",
-      "horizon": "0-3 months",
-      "impact": "Mixed",
-      "ts": "2026-12-22",
-      "source": "Reuters via Kitco",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-22/squeeze-threatens-lme-aluminum-benchmark-status-sources-say",
-      "headline": "Industry sources warn the LME squeeze threatens its benchmark status; its share of aluminum futures volume fell to 73.5% in November."
-    },
-    {
-      "theme": "Supply / Indonesia",
-      "horizon": "0-12 months",
-      "impact": "Bearish",
-      "ts": "2026-12-22",
-      "source": "AL Circle",
-      "url": "https://www.alcircle.com/news/alamtri-minerals-targets-500kt-of-aluminium-production-from-north-kalimantan-smelter-in-2027-122460",
-      "headline": "Alamtri targets 500,000 t from its North Kalimantan smelter in 2027, up from about 370,000 t in 2026."
-    },
-    {
-      "theme": "Alumina / China",
-      "horizon": "Near-term",
-      "impact": "Mixed",
-      "ts": "2026-12-22",
-      "source": "AL Circle",
-      "url": "https://www.alcircle.com/news/chinas-alumina-imports-cross-3-4mt-as-australia-and-indonesia-feed-the-largest-aluminium-market-122461",
-      "headline": "China imported 3.43 Mt of alumina in January-November, up 253.5% on the year, mostly from Australia and Indonesia."
     }
   ],
   "earnings": [
@@ -1527,10 +1539,26 @@
     [
       "SMM - Jiangyin billet capacity cut (25 Dec 2026)",
       "https://news.metal.com/newscontent/DMURIY7PJG6ATZMXABCLXG4LDCFAT2FZGKLVGYA-jiangyin-jiangsu-to-approve-aluminum-semis-safety-and-environmental-upgrade-project-aluminum-billet-capacity-cut"
+    ],
+    [
+      "SMM - South32 Q1 2027 MJP deal (25 Dec 2026)",
+      "https://news.metal.com/newscontent/SKNUYFM45FGII4RZMHKCISDLOW2J7JUPWJFOZUI-smm-flash-news-s32-concludes-q1-2027-cif-mjp-deal-at-usd-125t"
+    ],
+    [
+      "Reuters via Kitco - LME backwardation cap cut (24 Dec 2026)",
+      "https://www.kitco.com/news/off-the-wire/2026-12-24/lme-further-cuts-aluminum-backwardation-cap-response-squeeze"
+    ],
+    [
+      "Pakistan Today - Tankers hit mines near Hormuz (26 Dec 2026)",
+      "https://www.pakistantoday.com.pk/2026/12/26/four-tankers-caught-fire-after-hitting-mines-near-strait-of-hormuz"
+    ],
+    [
+      "SMM - Fluoride salt weekly review (24 Dec 2026)",
+      "https://news.metal.com/newscontent/QS4JAVAGC3ZT4TBJK2LNSXHJZPSGCDXFGTXBZIQ-raw-material-market-continues-to-weaken-while-tight-spot-cargo-supply-supports-stable-prices-smm-fluoride-salt-weekly-review"
     ]
   ],
   "caveats": [
-    "LME prices and stocks are the official figures for Wed 23 Dec 2026, from Westmetall. The LME set 24 December prices, but Westmetall had not posted them when checked on 26 December.",
+    "LME prices and stocks are the official figures for Wed 23 Dec 2026, from Westmetall. The LME set 24 December prices, but Westmetall had not posted them when checked on 27 December.",
     "LME averages are monthly means of official prices for November 2026, the last complete month. The LME is closed on 25 and 28 December and on 1 January.",
     "Backwardation means cash is above the three-month price. Contango means cash is below it.",
     "Premiums, alumina, raw materials and freight are assessed weekly, monthly or quarterly. Each row shows its own date and may be older than the LME price.",
@@ -1761,21 +1789,21 @@
       },
       {
         "title": "Strait of Hormuz attacks",
-        "risk": "UKMTO reported two attacks on or near tankers off Oman on 24 December; two crew of the MT Al Tarf are missing. As of 24 Dec 2026, Al Jazeera.",
+        "risk": "Iran's military said four tankers hit mines near the strait on 25-26 December; Reuters could not verify. UKMTO reported attacks off Oman on 24 December. As of 26 Dec 2026, Pakistan Today.",
         "likelihood": "High",
         "impact": "High",
         "trend": "up",
-        "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
-        "as_of": "2026-12-24"
+        "url": "https://www.pakistantoday.com.pk/2026/12/26/four-tankers-caught-fire-after-hitting-mines-near-strait-of-hormuz",
+        "as_of": "2026-12-26"
       },
       {
         "title": "LME squeeze and benchmark trust",
-        "risk": "The official cash premium over three-month eased to $101/t on 23 December from $367.50/t on 23 November, but LME stocks remain low. As of 23 Dec 2026, LME via Westmetall.",
+        "risk": "The LME cut its aluminum backwardation cap to 0.25% of cash on 24 December, its fourth step in a month. Cash was $101/t over three-month on 23 December. As of 24 Dec 2026, Reuters via Kitco.",
         "likelihood": "Medium",
         "impact": "High",
         "trend": "down",
-        "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash",
-        "as_of": "2026-12-23"
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/lme-further-cuts-aluminum-backwardation-cap-response-squeeze",
+        "as_of": "2026-12-24"
       },
       {
         "title": "Higher US rates and strong dollar",
@@ -1806,12 +1834,12 @@
       },
       {
         "title": "Lower Asian premiums",
-        "risk": "Producers offered Japan $195-220/t for Q1 2027, 14-24% below the $255/t paid in Q4. As of 2 Dec 2026, AL Circle.",
+        "risk": "South32 agreed a Q1 2027 Japan premium of $125/t, 51% below the $255/t paid in Q4; other producers had not settled. As of 25 Dec 2026, SMM.",
         "likelihood": "High",
         "impact": "Medium",
         "trend": "up",
-        "url": "https://www.alcircle.com/news/japan-aluminium-premium-talks-begin-with-q1-2027-offers-down-up-to-24-from-previous-quarter-122204",
-        "as_of": "2026-12-02"
+        "url": "https://news.metal.com/newscontent/SKNUYFM45FGII4RZMHKCISDLOW2J7JUPWJFOZUI-smm-flash-news-s32-concludes-q1-2027-cif-mjp-deal-at-usd-125t",
+        "as_of": "2026-12-25"
       },
       {
         "title": "Chinese exports",
@@ -1833,6 +1861,14 @@
         "status": "upcoming"
       },
       {
+        "date": "Tue 29-Dec-2026",
+        "date_iso": "2026-12-29",
+        "impact": "Medium",
+        "status": "upcoming",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/lme-further-cuts-aluminum-backwardation-cap-response-squeeze",
+        "event": "LME tom-next aluminum trading reopens under a backwardation cap cut to 0.25% of the cash price on 24 December."
+      },
+      {
         "date": "Thu 31-Dec-2026",
         "date_iso": "2026-12-31",
         "impact": "Medium",
@@ -1849,12 +1885,12 @@
         "status": "upcoming"
       },
       {
-        "date": "Pending (talks through December)",
-        "date_iso": "2026-12-31",
+        "date": "Resolved Fri 25-Dec-2026",
+        "date_iso": "2026-12-25",
         "impact": "High",
-        "event": "Q1 2027 Japan (MJP) premium: offers of $195-220/t against $255/t in Q4. No settlement found as of 26 December.",
-        "url": "https://www.alcircle.com/news/japan-aluminium-premium-talks-begin-with-q1-2027-offers-down-up-to-24-from-previous-quarter-122204",
-        "status": "upcoming"
+        "event": "Q1 2027 Japan (MJP) premium: South32 agreed the first deal at $125/t, down from $255/t in Q4; other producers had not settled.",
+        "url": "https://news.metal.com/newscontent/SKNUYFM45FGII4RZMHKCISDLOW2J7JUPWJFOZUI-smm-flash-news-s32-concludes-q1-2027-cif-mjp-deal-at-usd-125t",
+        "status": "resolved"
       },
       {
         "date": "Wed 13-Jan-2027",
@@ -3347,7 +3383,7 @@
       "index": "-",
       "risk": "High",
       "trend": "flat",
-      "src": "No public source. Smelter power contracts are private, so no price is shown.",
+      "src": "No public source. Smelter power contracts are private. Checked 27 Dec 2026.",
       "hist": [],
       "url": null
     },
@@ -3361,7 +3397,7 @@
       "index": "-",
       "risk": "Medium",
       "trend": "up",
-      "src": "China mainstream quote 13,400-13,800 yuan; value and chart show the low end. Spot supply is tight. As of 17 Dec 2026, SMM.",
+      "src": "China mainstream quote 13,400-13,800 yuan; value and chart show the low end. Spot supply is tight. As of 24 Dec 2026, SMM.",
       "hist": [
         [
           "May-26",
@@ -3398,9 +3434,13 @@
         [
           "17-Dec",
           13400
+        ],
+        [
+          "24-Dec",
+          13400
         ]
       ],
-      "url": "https://news.metal.com/newscontent/SKJNHM7QD2RYFA5IVUUJBP2SFQQKFDO7VEGGOHI-raw-material-under-pressure-costs-shifting-down-tight-spot-supply-supports-prices-fluctuating-at-highs-smm-fluoride-salt-weekly-review"
+      "url": "https://news.metal.com/newscontent/QS4JAVAGC3ZT4TBJK2LNSXHJZPSGCDXFGTXBZIQ-raw-material-market-continues-to-weaken-while-tight-spot-cargo-supply-supports-stable-prices-smm-fluoride-salt-weekly-review"
     },
     {
       "cat": "Bath & cell",
@@ -3412,7 +3452,7 @@
       "index": "-",
       "risk": "Low",
       "trend": "up",
-      "src": "China spot quote 8,600-9,400 yuan; value and chart show the low end. Prices are firm. As of 17 Dec 2026, SMM.",
+      "src": "China spot quote 8,600-9,400 yuan; value and chart show the low end. Prices are stable. As of 24 Dec 2026, SMM.",
       "hist": [
         [
           "May-26",
@@ -3449,9 +3489,13 @@
         [
           "17-Dec",
           8600
+        ],
+        [
+          "24-Dec",
+          8600
         ]
       ],
-      "url": "https://news.metal.com/newscontent/SKJNHM7QD2RYFA5IVUUJBP2SFQQKFDO7VEGGOHI-raw-material-under-pressure-costs-shifting-down-tight-spot-supply-supports-prices-fluctuating-at-highs-smm-fluoride-salt-weekly-review"
+      "url": "https://news.metal.com/newscontent/QS4JAVAGC3ZT4TBJK2LNSXHJZPSGCDXFGTXBZIQ-raw-material-market-continues-to-weaken-while-tight-spot-cargo-supply-supports-stable-prices-smm-fluoride-salt-weekly-review"
     },
     {
       "cat": "Bath & cell",
@@ -3463,7 +3507,7 @@
       "index": "-",
       "risk": "Low",
       "trend": "flat",
-      "src": "No public source. Cathode blocks are sold on private contracts.",
+      "src": "No public source. Cathode blocks are sold on private contracts. Checked 27 Dec 2026.",
       "hist": [],
       "url": null
     },
@@ -3662,7 +3706,7 @@
       "index": "-",
       "risk": "Low",
       "trend": "flat",
-      "src": "No public source. Grain refiner is sold on private contracts.",
+      "src": "No public source. Grain refiner is sold on private contracts. Checked 27 Dec 2026.",
       "hist": [],
       "url": null
     }
@@ -3672,8 +3716,8 @@
       "name": "Strait of Hormuz transit",
       "val": "174 corroborated crossings (10-16 Dec)",
       "trend": "up",
-      "note": "Open but heavily restricted: 174 corroborated crossings on 10-16 December, about 80% below pre-conflict traffic. As of 20 Dec 2026, UKMTO via Gulf News.",
-      "src": "UKMTO via Gulf News (20 Dec 2026) https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651"
+      "note": "Heavily restricted: 174 corroborated crossings on 10-16 December, about 80% below pre-war. Iran said four tankers hit mines there on 25-26 December. As of 26 Dec 2026, UKMTO and Pakistan Today.",
+      "src": "UKMTO via Gulf News (20 Dec 2026) https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651; Pakistan Today (26 Dec 2026) https://www.pakistantoday.com.pk/2026/12/26/four-tankers-caught-fire-after-hitting-mines-near-strait-of-hormuz"
     },
     {
       "name": "Red Sea / Bab al Mandeb corridor",
@@ -3691,10 +3735,10 @@
     },
     {
       "name": "Baltic Dry Index (BDI)",
-      "val": "3,259",
-      "trend": "up",
-      "note": "The index closed at 3,259, down 0.5% on the day but up about 6% in a month. Higher rates raise bauxite and alumina freight costs. As of 23 Dec 2026, Trading Economics.",
-      "src": "Trading Economics (23 Dec 2026) https://tradingeconomics.com/commodity/baltic"
+      "val": "3,248",
+      "trend": "flat",
+      "note": "The index fell 0.3% to 3,248 on 24 December, after 3,277 on 22 December. Higher rates raise bauxite and alumina freight costs. As of 24 Dec 2026, Trading Economics.",
+      "src": "Trading Economics (24 Dec 2026) https://tradingeconomics.com/commodity/baltic"
     },
     {
       "name": "Container freight (Drewry WCI)",
@@ -3707,7 +3751,7 @@
       "name": "Incoterms / demurrage",
       "val": null,
       "trend": "flat",
-      "note": "These are contract terms, not a market price. No public source.",
+      "note": "These are contract terms, not a market price. No public source. Checked 27 Dec 2026.",
       "src": "No public source"
     }
   ],
@@ -4764,12 +4808,12 @@
     "https://www.spglobal.com/energy/en/news-research/latest-news/metals/101326-japanese-q4-aluminum-premium-falls-35-to-255mt-cif-japan"
   ],
   "so_what": {
-    "line": "LME aluminum's latest published official is still 23 December: three-month $2,669, level with its 2026 low, with warehouse stock up 5,600 t.",
+    "line": "LME aluminum's latest published official is still 23 December: three-month $2,669, level with its 2026 low. Japan's first Q1 premium deal was 51% lower, at $125/t.",
     "points": [
       "Price: cash settled at $2,770 and three-month at $2,669, down $10 and $26.50 on the day. Both equal their 15 December levels. Aluminum had the largest daily fall of the five base metals.",
       "Supply: LME stock rose to 223,925 t, 15,250 t above its 14 December low. The cash premium over three-month widened to $101 from $84.50, but stays below the November average of $160.57.",
-      "Premiums: the US Midwest premium was about 86 cents/lb on 10 December, down 10.4% in a week. Producers offered Japan $195-220/t for Q1 2027, against $255 in Q4. No settlement was found by 26 December.",
-      "Watch: a three-month official below $2,669 would be a new 2026 low. The LME is closed on 25 and 28 December. Two tankers were attacked off Oman on 24 December."
+      "Premiums: South32 agreed a Q1 2027 Japan premium of $125/t on 25 December, against $255 in Q4, SMM said. The US Midwest premium was about 86 cents/lb on 10 December.",
+      "Watch: a three-month official below $2,669 would be a new 2026 low. LME tom-next trading reopens on 29 December under a 0.25% backwardation cap. Iran said four tankers hit mines near Hormuz on 25-26 December."
     ]
   },
   "forward": {
