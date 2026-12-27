@@ -116,10 +116,10 @@
   "macro": [
     {
       "name": "Brent crude ($/bbl)",
-      "value": "88.22",
-      "day": "little changed on 24 December",
-      "note": "ICE Brent February futures settled at $88.22 on 24 December, from $88.45. Trading Economics quotes about $90.5-90.8 on another basis. As of 24 Dec 2026, ICE via TradingView.",
-      "day_pct": null,
+      "value": "90.80",
+      "day": "+0.17% on 24 December",
+      "note": "ICE Brent February futures closed at $90.80 on 24 December, up 0.17% from $90.65. The March contract was lower, at $88.22. As of 24 Dec 2026, ICE via TradingView.",
+      "day_pct": 0.17,
       "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
     },
     {
@@ -1555,6 +1555,10 @@
     [
       "SMM - Fluoride salt weekly review (24 Dec 2026)",
       "https://news.metal.com/newscontent/QS4JAVAGC3ZT4TBJK2LNSXHJZPSGCDXFGTXBZIQ-raw-material-market-continues-to-weaken-while-tight-spot-cargo-supply-supports-stable-prices-smm-fluoride-salt-weekly-review"
+    ],
+    [
+      "SMM - Rio Tinto cuts Q1 2027 MJP offer to $190/t (18 Dec 2026)",
+      "https://news.metal.com/newscontent/SRPKOMDVPOAYNT6LXS2QUS4OPFBDR726TQRNECI-smm-flash-news-rta-revises-q1-2027-cif-mjp-premium-offer-to-usd-190t"
     ]
   ],
   "caveats": [
@@ -4795,11 +4799,11 @@
       ]
     },
     {
-      "t": "Q1 2027 Japan talks point lower",
-      "d": "South32 quoted $195/t and Rio Tinto $220/t, against $255/t in Q4. Spot deals were below both offers. No settlement had been published by 24 December. As of 4 Dec 2026, SMM.",
+      "t": "The first Q1 2027 Japan deal is well below Q4",
+      "d": "South32 agreed $125/t, against $255/t in Q4 and its opening offer of $195/t. Rio Tinto had cut its offer to $190/t from $220/t on 18 December. Other producers had not settled. As of 25 Dec 2026, SMM.",
       "src": [
-        "SMM - Overseas aluminum market sees thin trading as Q1 MJP negotiations begin (4 Dec 2026)",
-        "https://news.metal.com/newscontent/NTPO52LJYCESL5A4OA534RNMXCLRV6BDGCSU7VI-smm-analysis-overseas-usd-aluminum-market-sees-thin-trading-as-q1-mjp-negotiations-begin"
+        "SMM - South32 Q1 2027 MJP deal (25 Dec 2026)",
+        "https://news.metal.com/newscontent/SKNUYFM45FGII4RZMHKCISDLOW2J7JUPWJFOZUI-smm-flash-news-s32-concludes-q1-2027-cif-mjp-deal-at-usd-125t"
       ]
     }
   ],
