@@ -94,7 +94,7 @@ ul.news li:last-child{border-bottom:none}
 .imp.high{background:var(--dn)}.imp.medium{background:#d9901f}.imp.low{background:#8b96a5}
 .rail-earn td,.rail-earn th{padding:7px 4px}
 .rail-earn{table-layout:fixed}
-.rail-earn .co{display:flex;align-items:center;gap:0}.rail-earn .co b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rail-earn .co{display:flex;align-items:flex-start;gap:0}.rail-earn .co .dot{margin-top:5px}.rail-earn .co b{min-width:0;overflow-wrap:anywhere}
 .chart{width:100%;position:relative}.chart svg{display:block;width:100%;height:auto;touch-action:pan-y}
 .ctip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:4px;padding:6px 10px;font-size:11.5px;line-height:1.5;display:none;z-index:5;white-space:nowrap}
 .legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:11.5px;color:var(--mut);padding:4px 2px 0}
@@ -570,7 +570,7 @@ const SECTIONS=[
   const it=table('<th>Input</th><th class="num">Value</th><th>Trend</th><th>Note</th>',D.inputs.items.map(r=>`<tr><td style="min-width:130px"><b>${esc(r.label)}</b></td><td class="num" style="white-space:normal;min-width:110px">${val(r)}</td><td style="min-width:100px">${trend(r)}</td><td class="note">${xp(r.note,3)}</td></tr>`).join(''));
   const word={red:'High concern',amber:'Watch',green:'Normal'};
   const hasV=arr(D.inputs.logistics).some(r=>r.value);
-  const lg=table(`<th>Route / cost line</th><th>Status</th>${hasV?'<th>Latest reading</th>':''}<th>Note</th>`,D.inputs.logistics.map(r=>`<tr><td style="min-width:130px"><b>${esc(r.label)}</b></td><td style="white-space:nowrap">${r.status?`<span class="dot ${escRaw(r.status)}"></span>${esc(word[r.status]||r.status)}`:'—'}</td>${hasV?`<td style="min-width:180px">${r.value?xp(r.value,3):'—'}</td>`:''}<td class="note">${xp(r.note,3)}</td></tr>`).join(''));
+  const lg=table(`<th>Route / cost line</th><th>Status</th>${hasV?'<th>Latest reading</th>':''}<th>Note</th>`,D.inputs.logistics.map(r=>`<tr><td style="min-width:130px"><b>${esc(r.label)}</b></td><td style="white-space:nowrap">${r.status?`<span class="dot ${escRaw(r.status)}"></span>${esc(word[r.status]||r.status)}`:'—'}</td>${hasV?`<td style="min-width:180px">${r.value?xp(r.value,3):'—'}</td>`:''}<td class="note">${xp(r.note,3)}<span class="src">${link(r.url,'Source')}</span></td></tr>`).join(''));
   const notes=arr(D.alumina.notes);
   return panel('Alumina',pr,'periodic assessments')+(notes.length?panel('Alumina Notes',`<ul class="news">${notes.map(n=>`<li>${xp(n,3)}</li>`).join('')}</ul>`):'')+panel('Smelter Input Basket',it)+panel('Logistics and Freight',lg);
  },
