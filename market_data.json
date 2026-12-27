@@ -118,7 +118,7 @@
       "name": "Brent crude ($/bbl)",
       "value": "90.80",
       "day": "+0.17% on 24 December",
-      "note": "ICE Brent February futures closed at $90.80 on 24 December, up 0.17% from $90.65. The March contract was lower, at $88.22. As of 24 Dec 2026, ICE via TradingView.",
+      "note": "ICE Brent February futures closed at $90.80 on 24 December, up 0.17% from $90.65. The March contract was lower, at $88.22. As of 24 Dec 2026, ICE via TradingView and Trading Economics.",
       "day_pct": 0.17,
       "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
     },
@@ -126,7 +126,7 @@
       "name": "European gas TTF (EUR/MWh)",
       "value": "63.84",
       "day": "-4.01% on 24 December",
-      "note": "Dutch gas front-month futures closed 4.0% lower at EUR 63.84/MWh, from EUR 66.51. Lower gas prices ease European smelter power costs. As of 24 Dec 2026, ICE via TradingView.",
+      "note": "Dutch gas front-month futures closed 4.0% lower at EUR 63.84/MWh, from EUR 66.51. Lower gas prices ease European smelter power costs. As of 24 Dec 2026, ICE via TradingView and Trading Economics.",
       "day_pct": -4.01,
       "url": "https://tradingeconomics.com/commodity/eu-natural-gas"
     },
@@ -134,7 +134,7 @@
       "name": "US dollar index (DXY)",
       "value": "106.12",
       "day": "-0.22% on 24 December",
-      "note": "The dollar index closed at 106.12, from 106.35. A stronger dollar makes dollar-priced metal dearer for buyers in other currencies. As of 24 Dec 2026, TradingView.",
+      "note": "The dollar index closed at 106.12, from 106.35. A stronger dollar makes dollar-priced metal dearer for buyers in other currencies. As of 24 Dec 2026, Trading Economics and TradingView.",
       "day_pct": -0.22,
       "url": "https://tradingeconomics.com/united-states/currency"
     },
@@ -150,7 +150,7 @@
       "name": "US 10-year Treasury yield (%)",
       "value": "5.03",
       "day": "+1.0 bp on 24 December",
-      "note": "The yield rose 1 bp to 5.03%, from 5.02%. High yields raise the cost of financing metal stocks. As of 24 Dec 2026, TradingView.",
+      "note": "The yield rose 1 bp to 5.03%, from 5.02%. High yields raise the cost of financing metal stocks. As of 24 Dec 2026, Trading Economics and TradingView.",
       "day_pct": 0.2,
       "url": "https://tradingeconomics.com/united-states/government-bond-yield",
       "change_bp": 1.0
@@ -1559,6 +1559,14 @@
     [
       "SMM - Rio Tinto cuts Q1 2027 MJP offer to $190/t (18 Dec 2026)",
       "https://news.metal.com/newscontent/SRPKOMDVPOAYNT6LXS2QUS4OPFBDR726TQRNECI-smm-flash-news-rta-revises-q1-2027-cif-mjp-premium-offer-to-usd-190t"
+    ],
+    [
+      "Almexa - Section 232 aluminum tariffs (7 Dec 2026)",
+      "https://www.almexa.com.mx/en/section-232-aluminum-tariffs/"
+    ],
+    [
+      "CRU - Aluminum price assessment methodology (June 2026)",
+      "https://www.crugroup.com/globalassets/cru-methodology/en-guides/cru_price_assessment_methodology_aluminium-june-2026.pdf"
     ]
   ],
   "caveats": [
@@ -4776,7 +4784,7 @@
     "us_rate": 0.5,
     "eu_duty": 0.03,
     "us_dp_match": "US Midwest Duty-Paid",
-    "us_note": "50% on primary aluminum since 4 June 2025, charged on full customs value since 6 April 2026. The UK pays 25%, and US smelter investors may qualify for half rate. As of 7 Dec 2026.",
+    "us_note": "50% on primary aluminum since 4 June 2025, charged on full customs value since 6 April 2026. The UK pays 25%, and US smelter investors may qualify for half rate. As of 7 Dec 2026, Almexa summary of US proclamations.",
     "eu_note": "3% on unalloyed ingot; alloyed metal pays more (foundry alloy 6%; billet is listed at 4%, with a move to 6% from January 2026 also noted). CBAM applies from 2026. As of June 2026, CRU.",
     "us_url": "https://www.almexa.com.mx/en/section-232-aluminum-tariffs/",
     "eu_url": "https://www.crugroup.com/globalassets/cru-methodology/en-guides/cru_price_assessment_methodology_aluminium-june-2026.pdf"

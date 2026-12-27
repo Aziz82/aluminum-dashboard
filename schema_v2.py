@@ -291,7 +291,8 @@ def to_dashboard(e):
         reg.append({'region':p.get('name'),'premium':cur,'unit':'$/t',
                     'change':round(chg,1) if chg is not None else None,
                     'basis':p.get('basis') or p.get('src'), 'prev':prev,
-                    'status':p.get('status') or 'amber'})
+                    'status':p.get('status') or 'amber',
+                    'url':_first_url(p.get('url'), p.get('src_url'))})
     ph = e.get('premium_history', {}) or {}
     settlements = []
     labels = ph.get('labels_reg', [])
@@ -305,10 +306,12 @@ def to_dashboard(e):
     tariffs = []
     if pt.get('us_rate') is not None:
         tariffs.append({'region':'United States','rate':f"{pt['us_rate']*100:.0f}%",'instrument':'Section 232',
-                        'status':'amber','note':pt.get('us_note') or 'Headline tariff rate; see Sources'})
+                        'status':'amber','note':pt.get('us_note') or 'Headline tariff rate; see Sources',
+                        'url':_first_url(pt.get('us_url'))})
     if pt.get('eu_duty') is not None:
         tariffs.append({'region':'European Union','rate':f"{pt['eu_duty']*100:.0f}% + CBAM",'instrument':'Import duty',
-                        'status':'amber','note':pt.get('eu_note') or 'Import duty; carbon border adjustment applies separately'})
+                        'status':'amber','note':pt.get('eu_note') or 'Import duty; carbon border adjustment applies separately',
+                        'url':_first_url(pt.get('eu_url'))})
     drivers = []
     for d in e.get('premium_drivers', []):
         src = d.get('src'); srctxt = src[0] if isinstance(src,list) and src else (src if isinstance(src,str) else None)
