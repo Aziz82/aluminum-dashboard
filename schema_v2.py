@@ -351,7 +351,7 @@ def to_dashboard(e):
         tr = (l.get('trend') or '').lower()
         logistics.append({'label':l.get('name'),'status':('red' if tr=='up' else 'green' if tr=='down' else 'amber'),
                           'value':l.get('val'), 'note':l.get('note'),
-                          'url':_first_url(l.get('url'), l.get('src_url'))})
+                          'url':_first_url(l.get('url'), l.get('src_url'), l.get('src'))})
     out['inputs'] = {'items':items,'logistics':logistics}
 
     # macro
