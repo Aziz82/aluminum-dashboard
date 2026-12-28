@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-27",
+  "report_date": "2026-12-28",
   "kpi_cards": [
     {
       "label": "LME CASH ($/t)",
@@ -308,6 +308,12 @@
   "net_read": "Three-month aluminum is at $2,669, held down by expected 2027 supply and a strong dollar. The $101 cash premium shows prompt metal is still tight. As of 23 Dec 2026, Westmetall.",
   "feed": [
     {
+      "when": "Sun 27-Dec-2026",
+      "impact": "Positive",
+      "text": "Strait of Hormuz: JMIC kept the threat level at severe after six attacks in 79 hours (Gulf News).",
+      "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
+    },
+    {
       "when": "Sat 26-Dec-2026",
       "impact": "Positive",
       "text": "Strait of Hormuz: Iran's military said four tankers hit mines near the strait; Reuters could not verify (Pakistan Today).",
@@ -364,6 +370,42 @@
   ],
   "news": [
     {
+      "theme": "China / Supply",
+      "horizon": "Immediate",
+      "impact": "Bullish",
+      "ts": "2026-12-27",
+      "source": "SMM",
+      "url": "https://news.metal.com/newscontent/ROO3TZZUL66OUDWNNSXLBF3CCQEH2WEZJFM5VOI-market-sources-say-an-aluminum-plant-in-yunnan-experienced-a-pot-leakage-incident-in-its-electrolysis-series",
+      "headline": "A Yunnan aluminum smelter shut one potline series after a molten-metal leak and fire on 27 December; restart timing is under assessment, SMM said."
+    },
+    {
+      "theme": "Hormuz",
+      "horizon": "Immediate",
+      "impact": "Bullish",
+      "ts": "2026-12-28",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724",
+      "headline": "JMIC kept the Strait of Hormuz threat level at severe on 27 December after six attacks in 79 hours, and said more tanker attacks are highly likely."
+    },
+    {
+      "theme": "China",
+      "horizon": "Immediate",
+      "impact": "Bearish",
+      "ts": "2026-12-28",
+      "source": "SMM",
+      "url": "https://news.metal.com/newscontent/DROJKOR3WGNT52IPLJVW4ZRS3AHVY4JTWJE2RHA-supply-disruptions-combined-with-low-inventory-limit-short-term-downside-for-aluminum-prices-smm-aluminum-morning-meeting-summary",
+      "headline": "China's aluminum ingot social inventory rose 4,500 t from 24 December to about 430,000 t on 28 December; SMM A00 fell 440 yuan to 18,640 yuan/t on 26 December."
+    },
+    {
+      "theme": "China / Scrap",
+      "horizon": "0-3 months",
+      "impact": "Mixed",
+      "ts": "2026-12-26",
+      "source": "AL Circle",
+      "url": "https://alcircle.com/news/press-release/china-s-aluminium-scrap-imports-surge-in-november-2026-thailand-and-uk-lead-sources-122526",
+      "headline": "China imported 180,000 t of aluminum scrap in November, up 10.7% on the year; January-November imports fell 4.4% to 1.745 Mt."
+    },
+    {
       "theme": "Geopolitics",
       "horizon": "Immediate",
       "impact": "Bullish",
@@ -418,15 +460,6 @@
       "headline": "UKMTO reported two attacks on tankers off Oman on 24 December; two Indian crew are missing. Gulf supply risk stays high."
     },
     {
-      "theme": "China",
-      "horizon": "Near-term",
-      "impact": "Bearish",
-      "ts": "2026-12-24",
-      "source": "SMM",
-      "url": "https://news.metal.com/newscontent/Q2SFP5KOE2EH2DIHLUX2RHAMQW7B2WHYHDGD6HI-december-24-2026-aluminum-ingot-smm-data",
-      "headline": "China's aluminum ingot social inventory rose 12,000 t in a week to 429,000 t on 24 December, SMM data show."
-    },
-    {
       "theme": "India",
       "horizon": "0-6 months",
       "impact": "Mixed",
@@ -461,33 +494,6 @@
       "source": "Reuters via Business Recorder",
       "url": "https://brecorder.com/news/40454999/aluminium-slumps-to-nearly-15-month-low-as-surplus-looms",
       "headline": "LME aluminum stocks rose to 223,925 t on 23 December, the highest since 18 November, after 5,975 t arrived in Trieste, Italy."
-    },
-    {
-      "theme": "M&A / Europe",
-      "horizon": "0-6 months",
-      "impact": "Mixed",
-      "ts": "2026-12-23",
-      "source": "AL Circle",
-      "url": "https://www.alcircle.com/news/eu-clears-alba-s-proposed-acquisition-of-france-s-largest-aluminium-smelter-122478",
-      "headline": "Alba wins EU foreign-subsidies clearance to buy Aluminium Dunkerque, a 300,000 t/yr smelter. French investment approval is still needed."
-    },
-    {
-      "theme": "Supply / India",
-      "horizon": "1-3 years",
-      "impact": "Bearish",
-      "ts": "2026-12-23",
-      "source": "AL Circle",
-      "url": "https://www.alcircle.com/news/hindalco-plans-inr-500-billion-spend-to-boost-primary-aluminium-production-122477",
-      "headline": "Hindalco plans to invest INR 500 billion in India over three years and says it can double its brownfield capacity."
-    },
-    {
-      "theme": "Macro",
-      "horizon": "0-3 months",
-      "impact": "Bearish",
-      "ts": "2026-12-23",
-      "source": "Trading Economics",
-      "url": "https://tradingeconomics.com/united-states/currency",
-      "headline": "US core PCE inflation hit a three-year high of 3.4% in November; markets price about an 85% chance of a January Fed rate increase."
     }
   ],
   "earnings": [
@@ -1567,10 +1573,30 @@
     [
       "CRU - Aluminum price assessment methodology (June 2026)",
       "https://www.crugroup.com/globalassets/cru-methodology/en-guides/cru_price_assessment_methodology_aluminium-june-2026.pdf"
+    ],
+    [
+      "SMM - Yunnan smelter pot leakage incident (27 Dec 2026)",
+      "https://news.metal.com/newscontent/ROO3TZZUL66OUDWNNSXLBF3CCQEH2WEZJFM5VOI-market-sources-say-an-aluminum-plant-in-yunnan-experienced-a-pot-leakage-incident-in-its-electrolysis-series"
+    ],
+    [
+      "SMM - Aluminum morning meeting summary (28 Dec 2026)",
+      "https://news.metal.com/newscontent/DROJKOR3WGNT52IPLJVW4ZRS3AHVY4JTWJE2RHA-supply-disruptions-combined-with-low-inventory-limit-short-term-downside-for-aluminum-prices-smm-aluminum-morning-meeting-summary"
+    ],
+    [
+      "Gulf News - JMIC warns of more attacks on tankers in Hormuz (28 Dec 2026)",
+      "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
+    ],
+    [
+      "AL Circle - China aluminium scrap imports in November (26 Dec 2026)",
+      "https://alcircle.com/news/press-release/china-s-aluminium-scrap-imports-surge-in-november-2026-thailand-and-uk-lead-sources-122526"
+    ],
+    [
+      "MeltValue - LME prices (24 Dec 2026)",
+      "https://meltvalue.com/lme-prices"
     ]
   ],
   "caveats": [
-    "LME prices and stocks are the official figures for Wed 23 Dec 2026, from Westmetall. The LME set 24 December prices, but Westmetall had not posted them when checked on 27 December.",
+    "LME prices and stocks are the official figures for Wed 23 Dec 2026, from Westmetall. Westmetall had not posted 24 December prices when checked on 28 December; MeltValue listed 24 December cash at $2,657.",
     "LME averages are monthly means of official prices for November 2026, the last complete month. The LME is closed on 25 and 28 December and on 1 January.",
     "Backwardation means cash is above the three-month price. Contango means cash is below it.",
     "Premiums, alumina, raw materials and freight are assessed weekly, monthly or quarterly. Each row shows its own date and may be older than the LME price.",
@@ -1801,12 +1827,12 @@
       },
       {
         "title": "Strait of Hormuz attacks",
-        "risk": "Iran's military said four tankers hit mines near the strait on 25-26 December; Reuters could not verify. UKMTO reported attacks off Oman on 24 December. As of 26 Dec 2026, Pakistan Today.",
+        "risk": "JMIC kept the Hormuz threat level at severe on 27 December after six attacks in 79 hours; a tanker was struck off Khasab that day. Further attacks are highly likely, it said. As of 28 Dec 2026, Gulf News.",
         "likelihood": "High",
         "impact": "High",
         "trend": "up",
-        "url": "https://www.pakistantoday.com.pk/2026/12/26/four-tankers-caught-fire-after-hitting-mines-near-strait-of-hormuz",
-        "as_of": "2026-12-26"
+        "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724",
+        "as_of": "2026-12-28"
       },
       {
         "title": "LME squeeze and benchmark trust",
@@ -3728,8 +3754,8 @@
       "name": "Strait of Hormuz transit",
       "val": "174 corroborated crossings (10-16 Dec)",
       "trend": "up",
-      "note": "Heavily restricted: 174 corroborated crossings on 10-16 December, about 80% below pre-war. Iran said four tankers hit mines there on 25-26 December. As of 26 Dec 2026, UKMTO and Pakistan Today.",
-      "src": "UKMTO via Gulf News (20 Dec 2026) https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651; Pakistan Today (26 Dec 2026) https://www.pakistantoday.com.pk/2026/12/26/four-tankers-caught-fire-after-hitting-mines-near-strait-of-hormuz"
+      "note": "Heavily restricted, about 80% below pre-war. JMIC kept the threat level at severe on 27 December after six attacks in 79 hours; 16 vessels were struck in the strait since 1 December. As of 28 Dec 2026, Gulf News.",
+      "src": "JMIC via Gulf News (28 Dec 2026) https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724; UKMTO via Gulf News (20 Dec 2026) https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651"
     },
     {
       "name": "Red Sea / Bab al Mandeb corridor",
@@ -4820,12 +4846,12 @@
     "https://www.spglobal.com/energy/en/news-research/latest-news/metals/101326-japanese-q4-aluminum-premium-falls-35-to-255mt-cif-japan"
   ],
   "so_what": {
-    "line": "LME aluminum's latest published official is still 23 December: three-month $2,669, level with its 2026 low. Japan's first Q1 premium deal was 51% lower, at $125/t.",
+    "line": "LME aluminum's latest published official is still 23 December: three-month $2,669, level with its 2026 low. A Yunnan potline outage and Hormuz attacks add supply risk.",
     "points": [
       "Price: cash settled at $2,770 and three-month at $2,669, down $10 and $26.50 on the day. Both equal their 15 December levels. Aluminum had the largest daily fall of the five base metals.",
       "Supply: LME stock rose to 223,925 t, 15,250 t above its 14 December low. The cash premium over three-month widened to $101 from $84.50, but stays below the November average of $160.57.",
       "Premiums: South32 agreed a Q1 2027 Japan premium of $125/t on 25 December, against $255 in Q4, SMM said. The US Midwest premium was about 86 cents/lb on 10 December.",
-      "Watch: a three-month official below $2,669 would be a new 2026 low. LME tom-next trading reopens on 29 December under a 0.25% backwardation cap. Iran said four tankers hit mines near Hormuz on 25-26 December."
+      "Watch: LME trading resumes on 29 December under a 0.25% backwardation cap. A Yunnan smelter shut a potline series after a fire on 27 December. JMIC rates the Hormuz threat severe."
     ]
   },
   "forward": {
@@ -5961,12 +5987,12 @@
       "name": "China operators (aggregate, incl. Chalco and Hongqiao)",
       "status": "November output 3.79 Mt, down 0.6% on the year; January-November up 2.9%",
       "impact": "High",
-      "update": "China is the largest source of supply, so slower output supports prices. January-November output was 42.53 Mt. As of 17 Dec 2026, National Bureau of Statistics.",
+      "update": "November output fell 0.6% on the year (NBS). A Yunnan smelter shut one potline series after a molten-metal leak and fire on 27 December; restart timing is unknown. As of 28 Dec 2026, SMM.",
       "src": [
-        "National Bureau of Statistics of China - Industrial Production in November 2026 (17 Dec 2026)",
-        "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html"
+        "SMM - Yunnan smelter pot leakage incident (27 Dec 2026)",
+        "https://news.metal.com/newscontent/ROO3TZZUL66OUDWNNSXLBF3CCQEH2WEZJFM5VOI-market-sources-say-an-aluminum-plant-in-yunnan-experienced-a-pot-leakage-incident-in-its-electrolysis-series"
       ],
-      "asof": "2026-12-17"
+      "asof": "2026-12-28"
     },
     {
       "name": "US / Canada trade policy (Section 232 and counter-tariffs)",
@@ -5981,8 +6007,8 @@
     }
   ],
   "trade_flows": {
-    "asof": "2026-12-21",
-    "note": "China data are for November, Indonesia for October; shipping lanes are as of mid-December 2026.",
+    "asof": "2026-12-28",
+    "note": "China data are for November, Indonesia for October; Gulf shipping is as of 28 December and the Red Sea as of 15 December 2026.",
     "flows": [
       {
         "from": "China",
@@ -5998,10 +6024,10 @@
         "from": "Gulf (GCC)",
         "to": "Asia & Europe",
         "impact": "Impaired",
-        "note": "Gulf metal faces delay and high insurance: Hormuz traffic is about 80% below pre-conflict levels, with 174 corroborated crossings on 10-16 December. As of 20 Dec 2026, UKMTO via Gulf News.",
+        "note": "Gulf metal faces delay and high insurance: traffic is about 80% below pre-war and JMIC rated the threat severe on 27 December after six attacks in 79 hours. As of 28 Dec 2026, JMIC via Gulf News.",
         "src": [
-          "UKMTO via Gulf News (20 Dec 2026)",
-          "https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651"
+          "JMIC via Gulf News (28 Dec 2026)",
+          "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724"
         ]
       },
       {
