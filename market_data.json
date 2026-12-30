@@ -65,20 +65,20 @@
   ],
   "premiums": [
     {
-      "name": "MJP Q4 (Main Japanese Port)",
-      "cur": 255,
-      "prev": 395,
+      "name": "MJP Q1 (Main Japanese Port)",
+      "cur": 125,
+      "prev": 255,
       "avg": null,
-      "src": "Quarterly contract premium for Japan, Q4 2026, against $395/t in Q3. South32 agreed the first Q1 2027 deal at $125/t on 25 December. As of 25 Dec 2026, S&P Global and SMM.",
-      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/101326-japanese-q4-aluminum-premium-falls-35-to-255mt-cif-japan"
+      "src": "Quarterly contract premium for Japan, Q1 2027, down 51% from $255/t in Q4. Platts based it on 10 trades at $125/t from 24 to 28 December. As of 28 Dec 2026, S&P Global.",
+      "url": "https://spglobal.com/energy/en/news-research/latest-news/metals/122926-japanese-q1-aluminum-premium-falls-51-to-125mt-cif-japan"
     },
     {
       "name": "CIF Japan spot (MJP spot)",
-      "cur": 130,
-      "prev": 385,
+      "cur": 100,
+      "prev": 130,
       "avg": null,
-      "src": "Platts spot premium on 1 December; the change is against $385/t on 23 June. CME December futures were lower, at $110/t on 23 December. As of 1 Dec 2026, AL Circle.",
-      "url": "https://www.alcircle.com/news/global-aluminium-outlook-2027-all-about-a-2-million-tonne-surplus-a-400-000-tonne-deficit-and-a-2-500-2-825-t-aluminium-price-forecast-122339"
+      "src": "Platts spot premium on 28 December; the change is against $130/t on 1 December. It was $237/t when the Q4 premium settled on 13 October. As of 28 Dec 2026, S&P Global.",
+      "url": "https://spglobal.com/energy/en/news-research/latest-news/metals/122926-japanese-q1-aluminum-premium-falls-51-to-125mt-cif-japan"
     },
     {
       "name": "European Duty Unpaid (EDU), CME December futures",
@@ -118,7 +118,7 @@
       "name": "Brent crude ($/bbl)",
       "value": "89.37",
       "day": "-0.87% on 29 December",
-      "note": "ICE Brent February 2027 futures closed at $89.37 on 29 December, down 0.87% from $90.15. The March contract settled lower, at $87.18. As of 29 Dec 2026, ICE via TradingView.",
+      "note": "ICE Brent February 2027 futures closed at $89.37 on 29 December, down 0.87% from $90.15. Trading Economics already shows March, at $87.18. As of 29 Dec 2026, ICE via TradingView.",
       "day_pct": -0.87,
       "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
     },
@@ -273,7 +273,7 @@
       "unit": "$/t",
       "asof": "19-Nov-26",
       "trend": "up",
-      "src": "A 30,000 t cargo for January shipment sold at $403/t FOB Western or $400/t FOB Eastern Australia. Western Australia was $405/t on 21 December. As of 19 Nov 2026, SMM.",
+      "src": "A 30,000 t cargo for January shipment sold at $403/t FOB Western or $400/t FOB Eastern Australia. Western Australia was $405/t on 24 December. As of 19 Nov 2026, SMM.",
       "url": "https://news.metal.com/newscontent/5S7LR2MO6NCBXWSPCRU4KFRFUD6P26QJYFLHI3Y-alumina-traded-at-403mt-fob-wa-or-400mt-fob-ea-for-jan-2027-shipment"
     },
     {
@@ -397,6 +397,15 @@
       "headline": "SMM A00 aluminum spot fell 130 yuan/t to 18,510 yuan/t, while the SHFE 2702 contract closed the 28 December night session at 18,125 yuan/t."
     },
     {
+      "theme": "Premiums",
+      "horizon": "0-3 months",
+      "impact": "Bearish",
+      "ts": "2026-12-29",
+      "source": "S&P Global",
+      "url": "https://spglobal.com/energy/en/news-research/latest-news/metals/122926-japanese-q1-aluminum-premium-falls-51-to-125mt-cif-japan",
+      "headline": "Platts assessed the Q1 2027 Japan aluminum premium at $125/t, down 51% from Q4, based on 10 trades; spot fell to $100/t."
+    },
+    {
       "theme": "Trade policy",
       "horizon": "0-6 months",
       "impact": "Mixed",
@@ -458,15 +467,6 @@
       "source": "Pakistan Today",
       "url": "https://www.pakistantoday.com.pk/2026/12/26/four-tankers-caught-fire-after-hitting-mines-near-strait-of-hormuz",
       "headline": "Iran's military said four tankers hit mines and caught fire near the Strait of Hormuz on 25-26 December; Reuters could not verify the reports."
-    },
-    {
-      "theme": "Premiums",
-      "horizon": "0-3 months",
-      "impact": "Bearish",
-      "ts": "2026-12-25",
-      "source": "SMM",
-      "url": "https://news.metal.com/newscontent/SKNUYFM45FGII4RZMHKCISDLOW2J7JUPWJFOZUI-smm-flash-news-s32-concludes-q1-2027-cif-mjp-deal-at-usd-125t",
-      "headline": "South32 agreed a Q1 2027 Japan (MJP) premium of $125/t, down from $255/t in Q4; other producers had not settled, SMM said."
     },
     {
       "theme": "China",
@@ -1609,6 +1609,22 @@
     [
       "SMM - Aluminum morning meeting summary (29 Dec 2026)",
       "https://news.metal.com/newscontent/4MEJRKFQAZYUNQXFROCTQWSJWBB6LBV7N3CLCSY-us-dollar-and-off-season-demand-weigh-on-shfe-aluminum-short-term-trend-rise-unlikely-smm-aluminum-morning-meeting-summary"
+    ],
+    [
+      "S&P Global - Japanese Q1 aluminum premium falls 51% to $125/mt CIF Japan (29 Dec 2026)",
+      "https://spglobal.com/energy/en/news-research/latest-news/metals/122926-japanese-q1-aluminum-premium-falls-51-to-125mt-cif-japan"
+    ],
+    [
+      "SMM - Bauxite weekly review (24 Dec 2026)",
+      "https://news.metal.com/newscontent/P3EQGIMPDCDAYMFAEYKPPG7AVIZXUYOGTUDYQGQ-ex-china-market-transactions-slow-down-during-holidays-2027-long-term-contracts-shift-to-monthly-pricing-smm-bauxite-weekly-review"
+    ],
+    [
+      "SMM - Magnesium weekly review (24 Dec 2026)",
+      "https://news.metal.com/newscontent/RN3GLXMHB3VTKY4U42UGGQSPIPSWIIA2DKSUMMQ-demand-overdraft-and-high-inventory-pressure-cost-support-fails-to-reverse-the-stagewise-weakness-in-the-magnesium-market-smm-magnesium-weekly-review"
+    ],
+    [
+      "SMM - Alcoa South32 deal recommended for approval (27 Dec 2026)",
+      "https://news.metal.com/newscontent/5WI6PC67WRF3FA43NCBMY6JNXMKKTB7W5MZSWSA-south-africa-approves-alcoas-56b-acquisition-of-south32s-aluminium-assets"
     ]
   ],
   "caveats": [
@@ -1888,12 +1904,12 @@
       },
       {
         "title": "Lower Asian premiums",
-        "risk": "South32 agreed a Q1 2027 Japan premium of $125/t, 51% below the $255/t paid in Q4; other producers had not settled. As of 25 Dec 2026, SMM.",
+        "risk": "The Q1 2027 Japan premium settled at $125/t, 51% below Q4, and the spot premium fell to $100/t on 28 December. As of 28 Dec 2026, S&P Global.",
         "likelihood": "High",
         "impact": "Medium",
         "trend": "up",
-        "url": "https://news.metal.com/newscontent/SKNUYFM45FGII4RZMHKCISDLOW2J7JUPWJFOZUI-smm-flash-news-s32-concludes-q1-2027-cif-mjp-deal-at-usd-125t",
-        "as_of": "2026-12-25"
+        "url": "https://spglobal.com/energy/en/news-research/latest-news/metals/122926-japanese-q1-aluminum-premium-falls-51-to-125mt-cif-japan",
+        "as_of": "2026-12-28"
       },
       {
         "title": "Chinese exports",
@@ -1939,11 +1955,11 @@
         "status": "upcoming"
       },
       {
-        "date": "Resolved Fri 25-Dec-2026",
-        "date_iso": "2026-12-25",
+        "date": "Resolved Mon 28-Dec-2026",
+        "date_iso": "2026-12-28",
         "impact": "High",
-        "event": "Q1 2027 Japan (MJP) premium: South32 agreed the first deal at $125/t, down from $255/t in Q4; other producers had not settled.",
-        "url": "https://news.metal.com/newscontent/SKNUYFM45FGII4RZMHKCISDLOW2J7JUPWJFOZUI-smm-flash-news-s32-concludes-q1-2027-cif-mjp-deal-at-usd-125t",
+        "event": "Q1 2027 Japan (MJP) premium settled at $125/t, down 51% from $255/t in Q4, Platts assessed on 28 December.",
+        "url": "https://spglobal.com/energy/en/news-research/latest-news/metals/122926-japanese-q1-aluminum-premium-falls-51-to-125mt-cif-japan",
         "status": "resolved"
       },
       {
@@ -3276,12 +3292,12 @@
   "raw_materials": [
     {
       "name": "Bauxite (SMM imported index / Guinea CIF China)",
-      "val": "71.55",
+      "val": "71.06",
       "unit": "$/dmt",
-      "asof": "27-Nov-26",
+      "asof": "24-Dec-26",
       "trend": "down",
-      "src": "SMM index for bauxite imported into China, down 0.9% in November. Guinea ore was $71.25/t delivered to China and $37/t at the loading port. As of 27 Nov 2026, SMM.",
-      "url": "https://news.metal.com/newscontent/BSCCBI7QOK5XDJ2OVZIKCIY3UPINSKPKSY7FGJI-smm-analysisnovember-2026-overseas-bauxite-review-import-index-eases-as-guinea-shipments-rise-chinese-arrivals-slow"
+      "src": "SMM index for bauxite imported into China, down from $71.55 on 27 November. Guinea ore was $70-72.5/t delivered to China and $32-42/t at the loading port. As of 24 Dec 2026, SMM.",
+      "url": "https://news.metal.com/newscontent/P3EQGIMPDCDAYMFAEYKPPG7AVIZXUYOGTUDYQGQ-ex-china-market-transactions-slow-down-during-holidays-2027-long-term-contracts-shift-to-monthly-pricing-smm-bauxite-weekly-review"
     },
     {
       "name": "Caustic soda (China alumina-plant contract)",
@@ -3615,19 +3631,15 @@
     {
       "cat": "Alloying & casting",
       "name": "Magnesium (99.9%)",
-      "val": "15,850",
+      "val": "15,950",
       "unit": "Y/t",
       "ratio": "—",
       "share": "—",
       "index": "-",
       "risk": "Low",
-      "trend": "flat",
-      "src": "Fugu 99.90% ingot at 15,800-15,900 yuan; value and chart show the midpoint. As of 10 Dec 2026, SMM.",
+      "trend": "down",
+      "src": "Fugu 99.90% ingot at 15,900-16,000 yuan, down 50 yuan on the week; value and chart show the midpoint. As of 24 Dec 2026, SMM.",
       "hist": [
-        [
-          "early Jun",
-          16300
-        ],
         [
           "mid-Jun",
           16300
@@ -3671,9 +3683,13 @@
         [
           "10-Dec",
           15850
+        ],
+        [
+          "24-Dec",
+          15950
         ]
       ],
-      "url": "https://news.metal.com/newscontent/OHOCO7SBPSTEVA4Z6VKEO37X3BX3Y4O5WRTUEKA-magnesium-industry-chain-tug-of-war-continues-short-term-consolidation-expected-smm-magnesium-weekly-review"
+      "url": "https://news.metal.com/newscontent/RN3GLXMHB3VTKY4U42UGGQSPIPSWIIA2DKSUMMQ-demand-overdraft-and-high-inventory-pressure-cost-support-fails-to-reverse-the-stagewise-weakness-in-the-magnesium-market-smm-magnesium-weekly-review"
     },
     {
       "cat": "Alloying & casting",
@@ -4815,11 +4831,7 @@
     },
     {
       "q": "Q1-27",
-      "v": null,
-      "range": [
-        195,
-        220
-      ]
+      "v": 125
     }
   ],
   "premium_tariff": {
@@ -4849,24 +4861,24 @@
       ]
     },
     {
-      "t": "The first Q1 2027 Japan deal is well below Q4",
-      "d": "South32 agreed $125/t, against $255/t in Q4 and its opening offer of $195/t. Rio Tinto had cut its offer to $190/t from $220/t on 18 December. Other producers had not settled. As of 25 Dec 2026, SMM.",
+      "t": "The Q1 2027 Japan premium settled well below Q4",
+      "d": "Platts assessed it at $125/t on 28 December, from 10 trades, against $255/t in Q4 and offers of $190-220/t. Spot fell to $100/t. As of 28 Dec 2026, S&P Global.",
       "src": [
-        "SMM - South32 Q1 2027 MJP deal (25 Dec 2026)",
-        "https://news.metal.com/newscontent/SKNUYFM45FGII4RZMHKCISDLOW2J7JUPWJFOZUI-smm-flash-news-s32-concludes-q1-2027-cif-mjp-deal-at-usd-125t"
+        "S&P Global - Japanese Q1 aluminum premium falls 51% to $125/mt CIF Japan (29 Dec 2026)",
+        "https://spglobal.com/energy/en/news-research/latest-news/metals/122926-japanese-q1-aluminum-premium-falls-51-to-125mt-cif-japan"
       ]
     }
   ],
   "premium_settlement_src": [
-    "S&P Global - Japanese Q4 aluminum premium falls 35% to $255/mt CIF Japan (13 Oct 2026)",
-    "https://www.spglobal.com/energy/en/news-research/latest-news/metals/101326-japanese-q4-aluminum-premium-falls-35-to-255mt-cif-japan"
+    "S&P Global - Japanese Q1 aluminum premium falls 51% to $125/mt CIF Japan (29 Dec 2026)",
+    "https://spglobal.com/energy/en/news-research/latest-news/metals/122926-japanese-q1-aluminum-premium-falls-51-to-125mt-cif-japan"
   ],
   "so_what": {
     "line": "LME aluminum fell to a new 2026 low of $2,560 on 29 December, and cash lost its premium over three-month as the squeeze unwound.",
     "points": [
       "Price: cash settled at $2,560, down $97, and three-month at $2,560, down $79 or 2.99%. Copper, nickel and lead also fell; zinc cash rose.",
       "Supply: LME stock eased 500 t to 223,325 t. Cash and three-month settled level, from an $18 backwardation on 24 December and a November average of $160.57.",
-      "Premiums: South32 agreed a Q1 2027 Japan premium of $125/t on 25 December, against $255 in Q4, SMM said. The US Midwest premium was about 86 cents/lb on 10 December.",
+      "Premiums: the Q1 2027 Japan premium settled at $125/t, against $255 in Q4, and spot fell to $100/t, Platts said. The US Midwest premium was about 86 cents/lb on 10 December.",
       "Watch: the LME closes early on 31 December and shuts on 1 January. A Yunnan smelter shut a potline series after a fire on 27 December. JMIC rates the Hormuz threat severe."
     ]
   },
@@ -5937,12 +5949,12 @@
       "name": "Alcoa (AA)",
       "status": "2026 output outlook reaffirmed; South32 deal expected to close in H1 2027",
       "impact": "Medium",
-      "update": "The deal changes ownership, not near-term supply. South Africa's Competition Commission backed the Hillside smelter purchase with conditions; the Tribunal decides. As of 10 Dec 2026, AL Circle.",
+      "update": "The deal changes ownership, not near-term supply. South Africa's Competition Commission recommended approval of the Hillside purchase; the Tribunal decides. As of 27 Dec 2026, SMM.",
       "src": [
-        "AL Circle - Alcoa's Hillside takeover faces conditions (10 Dec 2026)",
-        "https://www.alcircle.com/news/alcoa-s-hillside-takeover-faces-job-protection-and-investment-conditions-122301"
+        "SMM - South Africa Competition Commission recommends approval of Alcoa's South32 deal (27 Dec 2026)",
+        "https://news.metal.com/newscontent/5WI6PC67WRF3FA43NCBMY6JNXMKKTB7W5MZSWSA-south-africa-approves-alcoas-56b-acquisition-of-south32s-aluminium-assets"
       ],
-      "asof": "2026-12-10"
+      "asof": "2026-12-27"
     },
     {
       "name": "Qatalum (Hydro / QAMCO JV)",
