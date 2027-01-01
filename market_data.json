@@ -1,5 +1,5 @@
 {
-  "report_date": "2026-12-31",
+  "report_date": "2027-01-01",
   "kpi_cards": [
     {
       "label": "LME CASH ($/t)",
@@ -29,38 +29,38 @@
   "benchmark": [
     {
       "name": "LME Cash settlement",
-      "cur": 2538.0,
-      "prev": 2560.0,
-      "avg": 3106.79,
-      "note": "Official for Wed 30-Dec-2026, down $22.00 from 29 December. It is $568.79 below the November average of $3,106.79. Source: LME via Westmetall."
+      "cur": 2485.0,
+      "prev": 2538.0,
+      "avg": 2855.57,
+      "note": "Official for Thu 31-Dec-2026, down $53.00 from 30 December. It is $370.57 below the December average of $2,855.57. Source: LME via Westmetall."
     },
     {
       "name": "LME 3-month",
-      "cur": 2532.0,
-      "prev": 2560.0,
-      "avg": 2946.21,
-      "note": "Official for Wed 30-Dec-2026, down $28.00 (-1.09%), a new 2026 low below the $2,560 of 29 December. It is 15.89% below the first 2026 session. Source: LME via Westmetall."
+      "cur": 2465.5,
+      "prev": 2532.0,
+      "avg": 2718.05,
+      "note": "Official for Thu 31-Dec-2026, down $66.50 (-2.63%), a new 2026 low below the $2,532 of 30 December. It is 18.10% below the first 2026 session. Source: LME via Westmetall."
     },
     {
       "name": "LME warehouse stock (t)",
-      "cur": 221975,
-      "prev": 223325,
-      "avg": 223844,
-      "note": "Official for Wed 30-Dec-2026, down 1,350 t on the day and 13,300 t above the 14 December low. The November average was 223,844 t. Source: LME via Westmetall."
+      "cur": 221425,
+      "prev": 221975,
+      "avg": 215710,
+      "note": "Official for Thu 31-Dec-2026, down 550 t on the day and 12,750 t above the 14 December low. The December average was 215,710 t. Source: LME via Westmetall."
     },
     {
       "name": "Cash-to-3M spread",
-      "cur": 6.0,
-      "prev": 0.0,
-      "avg": 160.57,
-      "note": "Official for Wed 30-Dec-2026: cash $6.00 above three-month, a small backwardation, from level on 29 December. The November average was $160.57. Source: LME via Westmetall."
+      "cur": 19.5,
+      "prev": 6.0,
+      "avg": 137.52,
+      "note": "Official for Thu 31-Dec-2026: cash $19.50 above three-month, a backwardation, from $6.00 on 30 December. The December average was $137.52. Source: LME via Westmetall."
     },
     {
       "name": "EUR/USD LME fixing",
-      "cur": 1.0607,
-      "prev": 1.0664,
-      "avg": 1.10654,
-      "note": "Official for Wed 30-Dec-2026, down 0.53% from 1.0664 on 29 December. The November average was 1.1065. Source: LME fixing via Westmetall."
+      "cur": 1.0588,
+      "prev": 1.0607,
+      "avg": 1.0759,
+      "note": "Official for Thu 31-Dec-2026, down 0.18% from 1.0607 on 30 December. The December average was 1.0759. Source: LME fixing via Westmetall."
     }
   ],
   "premiums": [
@@ -81,11 +81,11 @@
       "url": "https://spglobal.com/energy/en/news-research/latest-news/metals/122926-japanese-q1-aluminum-premium-falls-51-to-125mt-cif-japan"
     },
     {
-      "name": "European Duty Unpaid (EDU), CME December futures",
+      "name": "European Duty Unpaid (EDU), CME January futures",
       "cur": 200.0,
-      "prev": 195.6,
+      "prev": null,
       "avg": null,
-      "src": "December futures, which settle on the month's average of the Fastmarkets Rotterdam premium. The last public spot range was $390-420/t on 13 November. As of 30 Dec 2026, CME via TradingView.",
+      "src": "January futures settled at $200/t with no trades; December futures, settled on the month's Fastmarkets Rotterdam average, closed at $192.17. As of 31 Dec 2026, CME via TradingView.",
       "url": "https://www.tradingview.com/symbols/COMEX-AEP1!/"
     },
     {
@@ -97,11 +97,11 @@
       "url": "https://www.fastmarkets.com/insights/european-billet-p1020-spread-narrows-sharply/"
     },
     {
-      "name": "US Midwest (Platts basis), CME December futures",
-      "cur": 1940.0,
-      "prev": 1896.0,
+      "name": "US Midwest (Platts basis), CME January futures",
+      "cur": 1962.1,
+      "prev": null,
       "avg": null,
-      "src": "December futures at 88.00 US cents/lb, converted to $/t. The change is against 29 December. As of 30 Dec 2026, CME via TradingView.",
+      "src": "January futures at 89.00 US cents/lb, converted to $/t. December futures, settled on the month's average, closed at 85.96 cents. As of 31 Dec 2026, CME via TradingView.",
       "url": "https://www.tradingview.com/symbols/COMEX-AUP1!/"
     },
     {
@@ -116,44 +116,44 @@
   "macro": [
     {
       "name": "Brent crude ($/bbl)",
-      "value": "87.03",
-      "day": "-2.62% on 30 December",
-      "note": "ICE Brent February 2027 futures expired on 30 December at $87.03, down 2.62% from $89.37. March, which Trading Economics shows, closed at $84.32. As of 30 Dec 2026, ICE via TradingView.",
-      "day_pct": -2.62,
+      "value": "90.33",
+      "day": "+7.13% on 31 December",
+      "note": "ICE Brent March 2027 futures, now the front month, closed at $90.33, up 7.13% from $84.32, after reports the US is weighing new Iran strikes. As of 31 Dec 2026, ICE via TradingView.",
+      "day_pct": 7.13,
       "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
     },
     {
       "name": "European gas TTF (EUR/MWh)",
-      "value": "63.92",
-      "day": "-0.15% on 30 December",
-      "note": "Dutch gas front-month futures closed at EUR 63.92/MWh, from EUR 64.01. Gas prices drive European smelter power costs. As of 30 Dec 2026, ICE via TradingView.",
-      "day_pct": -0.15,
+      "value": "66.65",
+      "day": "+4.27% on 31 December",
+      "note": "Dutch gas February futures closed at EUR 66.65/MWh, from EUR 63.92. Gas prices drive European smelter power costs. As of 31 Dec 2026, ICE via TradingView.",
+      "day_pct": 4.27,
       "url": "https://tradingeconomics.com/commodity/eu-natural-gas"
     },
     {
       "name": "US dollar index (DXY)",
-      "value": "106.98",
-      "day": "+0.19% on 30 December",
-      "note": "The dollar index closed at 106.98, from 106.77. A stronger dollar makes dollar-priced metal dearer for buyers in other currencies. As of 30 Dec 2026, TradingView.",
-      "day_pct": 0.19,
+      "value": "107.45",
+      "day": "+0.43% on 31 December",
+      "note": "The dollar index closed at 107.45, from 106.98. A stronger dollar makes dollar-priced metal dearer for buyers in other currencies. As of 31 Dec 2026, TradingView.",
+      "day_pct": 0.43,
       "url": "https://tradingeconomics.com/united-states/currency"
     },
     {
       "name": "EUR/USD",
-      "value": "1.0607",
-      "day": "-0.53% on 30 December",
-      "note": "LME euro fixing, down from 1.0664 on 29 December and below the November average of 1.1065. As of 30 Dec 2026, LME via Westmetall.",
-      "day_pct": -0.53,
+      "value": "1.0588",
+      "day": "-0.18% on 31 December",
+      "note": "LME euro fixing, down from 1.0607 on 30 December and below the December average of 1.0759. As of 31 Dec 2026, LME via Westmetall.",
+      "day_pct": -0.18,
       "url": "https://www.westmetall.com/en/markdaten.php"
     },
     {
       "name": "US 10-year Treasury yield (%)",
-      "value": "5.08",
-      "day": "+1.2 bp on 30 December",
-      "note": "The yield closed at 5.076%, from 5.064%. High yields raise the cost of financing metal stocks. As of 30 Dec 2026, TradingView.",
-      "day_pct": 0.24,
+      "value": "5.20",
+      "day": "+12.4 bp on 31 December",
+      "note": "The yield closed at 5.200%, from 5.076%. High yields raise the cost of financing metal stocks. As of 31 Dec 2026, TradingView.",
+      "day_pct": 2.44,
       "url": "https://tradingeconomics.com/united-states/government-bond-yield",
-      "change_bp": 1.2
+      "change_bp": 12.4
     }
   ],
   "macro_events": [
@@ -166,12 +166,6 @@
     "8 Jun 2026: the US changed tariff rates for some aluminum-containing products; the 50% rate on primary aluminum was unchanged."
   ],
   "lme_series": [
-    [
-      "08-Dec",
-      2949.0,
-      2814.0,
-      210700
-    ],
     [
       "09-Dec",
       2980.0,
@@ -255,17 +249,23 @@
       2538.0,
       2532.0,
       221975
+    ],
+    [
+      "31-Dec",
+      2485.0,
+      2465.5,
+      221425
     ]
   ],
   "chart_price_axis": [
-    2500,
+    2400,
     3450
   ],
   "chart_stock_axis": [
     180000,
     255000
   ],
-  "lme_commentary": "Three-month aluminum settled at $2,532 on 30 December, down 1.09% to a new 2026 low, and cash fell $22 to $2,538, a $6 backwardation. Reuters tied the drop to EGA's full restart at Al Taweelah. Stock fell 1,350 t. Copper and lead rose; nickel and zinc fell.",
+  "lme_commentary": "Three-month aluminum settled at $2,465.50 on 31 December, down 2.63% to a new 2026 low, and cash fell $53 to $2,485, a $19.50 backwardation. Stock fell 550 t. December's average cash price was $2,856, down from $3,107 in November. Copper and zinc rose; nickel and lead fell.",
   "alumina": [
     {
       "name": "Alumina FOB East Australia (SMM reported trade)",
@@ -296,17 +296,29 @@
     },
     {
       "name": "Platts FOB Australia (CME futures reference)",
-      "val": 403.62,
+      "val": 400.0,
       "unit": "$/t",
-      "asof": "30-Dec-26",
+      "asof": "31-Dec-26",
       "trend": "flat",
-      "src": "December futures, which settle on the month's average Platts price, so they track the LME alumina row closely. As of 30 Dec 2026, CME via TradingView.",
+      "src": "January futures settled at $400/t with no trades. December futures, settled on the month's average Platts price, closed at $403.62. As of 31 Dec 2026, CME via TradingView.",
       "url": "https://www.tradingview.com/symbols/COMEX-ALA1!/"
     }
   ],
   "alumina_notes": "Alumina outside China holds near $400-405/t while aluminum falls: the Platts price was $403.11 on 23 December, against $355.34 on 30 September. China is oversupplied, with the SMM index at 2,636 yuan/t. As of 23 Dec 2026, AL Circle and SMM.",
   "net_read": "Three-month aluminum is at $2,669, held down by expected 2027 supply and a strong dollar. The $101 cash premium shows prompt metal is still tight. As of 23 Dec 2026, Westmetall.",
   "feed": [
+    {
+      "when": "Thu 31-Dec-2026",
+      "impact": "Negative",
+      "text": "Oil: Brent jumped about 7% after a report that the US is weighing new Iran strikes (Reuters via Business Recorder).",
+      "url": "https://www.brecorder.com/news/40456135/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes"
+    },
+    {
+      "when": "Thu 31-Dec-2026",
+      "impact": "Negative",
+      "text": "Strait of Hormuz: an inbound tanker was hit by a projectile; UKMTO said the crew was safe (Gulf News).",
+      "url": "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-31-2026-1.500801256"
+    },
     {
       "when": "Thu 31-Dec-2026",
       "impact": "Mixed",
@@ -354,21 +366,54 @@
       "impact": "Negative",
       "text": "US PCE inflation: November headline 3.8% and core 3.4% on the year, above the Fed's 2% target (Trading Economics).",
       "url": "https://tradingeconomics.com/united-states/currency"
-    },
-    {
-      "when": "Tue 22-Dec-2026",
-      "impact": "Mixed",
-      "text": "Alba and Dunkerque: EU foreign-subsidies clearance disclosed on 22 December (AL Circle).",
-      "url": "https://www.alcircle.com/news/eu-clears-alba-s-proposed-acquisition-of-france-s-largest-aluminium-smelter-122478"
-    },
-    {
-      "when": "Mon 21-Dec-2026",
-      "impact": "Positive",
-      "text": "Strait of Hormuz: three more ships attacked from 20 December, according to UKMTO (gCaptain).",
-      "url": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/"
     }
   ],
   "news": [
+    {
+      "theme": "LME",
+      "horizon": "Immediate",
+      "impact": "Bearish",
+      "ts": "2026-12-31",
+      "source": "Westmetall",
+      "url": "https://www.westmetall.com/en/markdaten.php",
+      "headline": "LME three-month aluminum settled at $2,465.50 on 31 December, down $66.50 to a new 2026 low; cash was $2,485 and stock fell 550 t to 221,425 t."
+    },
+    {
+      "theme": "China",
+      "horizon": "0-3 months",
+      "impact": "Bearish",
+      "ts": "2026-12-31",
+      "source": "SMM",
+      "url": "https://news.metal.com/newscontent/7CLKFJIJDPIARHPEASNGZZSHS6FY3JW2QHYIRMA-december-aluminum-prices-plunge-loss-pressure-gradually-emerges-smm-analysis",
+      "headline": "SMM A00 aluminum fell 22.2% in December to 17,850 yuan/t on 31 December; SMM said about 2% of Chinese capacity was loss-making at that price."
+    },
+    {
+      "theme": "Macro",
+      "horizon": "Immediate",
+      "impact": "Mixed",
+      "ts": "2026-12-31",
+      "source": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40456135/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes",
+      "headline": "Oil jumped about 6% on 31 December after a report that the US is weighing new strikes on Iran; ICE Brent March futures closed at $90.33."
+    },
+    {
+      "theme": "Shipping",
+      "horizon": "Immediate",
+      "impact": "Bullish",
+      "ts": "2026-12-31",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-31-2026-1.500801256",
+      "headline": "A tanker inbound through the Strait of Hormuz was hit by a projectile on 31 December, a day after a tanker was struck near Saudi Arabia's Jazan refinery."
+    },
+    {
+      "theme": "LME",
+      "horizon": "0-3 months",
+      "impact": "Mixed",
+      "ts": "2026-12-31",
+      "source": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40456096/aluminium-carves-out-fresh-lows-after-me-smelter-returns",
+      "headline": "Reuters said cash aluminum's premium over three-month fell to $5 from over $400 last month; Sucden Financial expects nearby tightness could return in January."
+    },
     {
       "theme": "Macro",
       "horizon": "0-3 months",
@@ -377,15 +422,6 @@
       "source": "FXStreet",
       "url": "https://www.fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-495-in-december-non-manufacturing-pmi-improves-to-50-202612310132",
       "headline": "China's official manufacturing PMI rose to 49.5 in December from 49.4, in line with forecasts and a third month below 50."
-    },
-    {
-      "theme": "LME",
-      "horizon": "Immediate",
-      "impact": "Bearish",
-      "ts": "2026-12-30",
-      "source": "Westmetall",
-      "url": "https://www.westmetall.com/en/markdaten.php",
-      "headline": "LME three-month aluminum settled at $2,532 on 30 December, down $28 to a new 2026 low; cash was $2,538 and stock fell 1,350 t to 221,975 t."
     },
     {
       "theme": "Supply",
@@ -458,42 +494,6 @@
       "source": "SMM",
       "url": "https://news.metal.com/newscontent/DROJKOR3WGNT52IPLJVW4ZRS3AHVY4JTWJE2RHA-supply-disruptions-combined-with-low-inventory-limit-short-term-downside-for-aluminum-prices-smm-aluminum-morning-meeting-summary",
       "headline": "China's aluminum ingot social inventory rose 4,500 t from 24 December to about 430,000 t on 28 December; SMM A00 fell 440 yuan to 18,640 yuan/t on 26 December."
-    },
-    {
-      "theme": "China / Supply",
-      "horizon": "Immediate",
-      "impact": "Bullish",
-      "ts": "2026-12-27",
-      "source": "SMM",
-      "url": "https://news.metal.com/newscontent/ROO3TZZUL66OUDWNNSXLBF3CCQEH2WEZJFM5VOI-market-sources-say-an-aluminum-plant-in-yunnan-experienced-a-pot-leakage-incident-in-its-electrolysis-series",
-      "headline": "A Yunnan aluminum smelter shut one potline series after a molten-metal leak and fire on 27 December; restart timing is under assessment, SMM said."
-    },
-    {
-      "theme": "China / Scrap",
-      "horizon": "0-3 months",
-      "impact": "Mixed",
-      "ts": "2026-12-26",
-      "source": "AL Circle",
-      "url": "https://alcircle.com/news/press-release/china-s-aluminium-scrap-imports-surge-in-november-2026-thailand-and-uk-lead-sources-122526",
-      "headline": "China imported 180,000 t of aluminum scrap in November, up 10.7% on the year; January-November imports fell 4.4% to 1.745 Mt."
-    },
-    {
-      "theme": "Geopolitics",
-      "horizon": "Immediate",
-      "impact": "Bullish",
-      "ts": "2026-12-26",
-      "source": "Pakistan Today",
-      "url": "https://www.pakistantoday.com.pk/2026/12/26/four-tankers-caught-fire-after-hitting-mines-near-strait-of-hormuz",
-      "headline": "Iran's military said four tankers hit mines and caught fire near the Strait of Hormuz on 25-26 December; Reuters could not verify the reports."
-    },
-    {
-      "theme": "China",
-      "horizon": "Immediate",
-      "impact": "Bearish",
-      "ts": "2026-12-25",
-      "source": "SMM",
-      "url": "https://news.metal.com/newscontent/TEDX7Z4EALJ65IYIEMJSQJPE4SJ6OTMHB3POV2Y-futures-break-previous-low-again-market-confidence-remains-subdued-smm-south-china-spot-aluminum-daily-review",
-      "headline": "SHFE aluminum's January contract broke below its previous low on 25 December; Foshan spot traded at a 90-130 yuan/t premium, SMM said."
     }
   ],
   "earnings": [
@@ -1637,17 +1637,36 @@
     [
       "FXStreet - China NBS manufacturing PMI rises to 49.5 in December (31 Dec 2026)",
       "https://www.fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-495-in-december-non-manufacturing-pmi-improves-to-50-202612310132"
+    ],
+    [
+      "Reuters via Business Recorder - Aluminium carves out fresh lows after ME smelter returns (31 Dec 2026)",
+      "https://www.brecorder.com/news/40456096/aluminium-carves-out-fresh-lows-after-me-smelter-returns"
+    ],
+    [
+      "Reuters via Business Recorder - Oil prices up 6% after report that US is weighing new Iran strikes (31 Dec 2026)",
+      "https://www.brecorder.com/news/40456135/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes"
+    ],
+    [
+      "Gulf News - US/Israel-Iran war: what UAE residents need to know (31 Dec 2026)",
+      "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-31-2026-1.500801256"
+    ],
+    [
+      "SMM - December aluminum prices plunge, loss pressure gradually emerges (31 Dec 2026)",
+      "https://news.metal.com/newscontent/7CLKFJIJDPIARHPEASNGZZSHS6FY3JW2QHYIRMA-december-aluminum-prices-plunge-loss-pressure-gradually-emerges-smm-analysis"
+    ],
+    [
+      "AL Circle - US tariffs on 50% of EU metal exports breach 15% cap",
+      "https://www.alcircle.com/news/us-tariffs-on-50-of-eu-metal-exports-breach-15-cap-putting-transatlantic-aluminum-and-steel-trade-deal-under-pressure-122181"
     ]
   ],
   "caveats": [
-    "LME prices and stocks are the official figures for Wed 30 Dec 2026, from Westmetall. The LME closes early on 31 December and is shut on 1 January.",
-    "LME averages are monthly means of official prices for November 2026, the last complete month. The LME is closed on 1 January.",
+    "LME prices and stocks are the official figures for Thu 31 Dec 2026, from Westmetall. The LME is closed on 1 January and reopens on 4 January.",
+    "LME averages are monthly means of official prices for December 2026, the last complete month, with 21 sessions.",
     "Backwardation means cash is above the three-month price. Contango means cash is below it.",
     "Premiums, alumina, raw materials and freight are assessed weekly, monthly or quarterly. Each row shows its own date and may be older than the LME price.",
     "Oil, gas, currency and bond figures from Trading Economics are market reference quotes, not official settlements.",
-    "A dash means no public source was found. Missing figures are not estimated.",
+    "A dash means no public source was found, and missing figures are not estimated. All information is public; nothing here is investment advice.",
     "Price and balance forecasts belong to the named institutions. News impact tags, producer impact levels and risk ratings are editorial judgments based on the source cited.",
-    "All information is public. Nothing here is investment advice.",
     "The Q2 2026 Japan premium is shown as the midpoint of the published $350-353/t range. The market condition reading applies fixed rules to published data and is not a forecast."
   ],
   "outlook": {
@@ -1871,21 +1890,21 @@
       },
       {
         "title": "Strait of Hormuz attacks",
-        "risk": "JMIC kept the Hormuz threat level at severe on 27 December after six attacks in 79 hours; a tanker was struck off Khasab that day. Further attacks are highly likely, it said. As of 28 Dec 2026, Gulf News.",
+        "risk": "Orbital Risk counted 49 ships struck in December, against 35 in November; a tanker inbound through Hormuz was hit on 31 December. Gulf smelter supplies remain at risk. As of 31 Dec 2026, Gulf News.",
         "likelihood": "High",
         "impact": "High",
         "trend": "up",
-        "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724",
-        "as_of": "2026-12-28"
+        "url": "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-31-2026-1.500801256",
+        "as_of": "2026-12-31"
       },
       {
         "title": "LME squeeze and benchmark trust",
-        "risk": "After the LME's fourth rule change in a month, cash settled only $6 above three-month on 30 December, from a backwardation above $400/t in November. As of 30 Dec 2026, LME via Westmetall and Reuters.",
+        "risk": "After four LME rule changes in a month, cash settled $19.50 above three-month on 31 December, from a backwardation above $400/t in November. Sucden sees nearby tightness possibly returning in January. As of 31 Dec 2026, Reuters.",
         "likelihood": "Medium",
         "impact": "High",
-        "trend": "down",
-        "url": "https://www.westmetall.com/en/markdaten.php",
-        "as_of": "2026-12-30"
+        "trend": "flat",
+        "url": "https://www.brecorder.com/news/40456096/aluminium-carves-out-fresh-lows-after-me-smelter-returns",
+        "as_of": "2026-12-31"
       },
       {
         "title": "Higher US rates and strong dollar",
@@ -1959,12 +1978,12 @@
         "status": "resolved"
       },
       {
-        "date": "Thu 31-Dec-2026",
+        "date": "Resolved Thu 31-Dec-2026",
         "date_iso": "2026-12-31",
         "impact": "Medium",
-        "event": "EU trigger date: it may suspend tariff concessions if US duties on EU steel and aluminum derivatives still exceed 15%.",
-        "url": "https://eur-lex.europa.eu/eli/reg/2026/1455/oj/eng",
-        "status": "upcoming"
+        "event": "The EU trigger date on US duties above 15% for steel and aluminum derivatives passed; no public report of an EU suspension of concessions was found by 1 January.",
+        "url": "https://www.alcircle.com/news/us-tariffs-on-50-of-eu-metal-exports-breach-15-cap-putting-transatlantic-aluminum-and-steel-trade-deal-under-pressure-122181",
+        "status": "resolved"
       },
       {
         "date": "Resolved Mon 28-Dec-2026",
@@ -2060,14 +2079,6 @@
         "impact": "High",
         "event": "US Federal Reserve raised its rate range by 25 bp to 4.00-4.25% in a 12-0 vote.",
         "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-        "status": "resolved"
-      },
-      {
-        "date": "Resolved Tue 01-Dec-2026",
-        "date_iso": "2026-12-01",
-        "impact": "Medium",
-        "event": "EGA said its Al Taweelah restoration was 75% complete, with 987 of 1,262 cells restarted. Full restart is planned by Q1 2027.",
-        "url": "https://www.alcircle.com/news/ega-restarts-all-404-cells-of-potline-1-as-al-taweelah-smelter-restoration-reaches-75-122174",
         "status": "resolved"
       }
     ],
@@ -3706,19 +3717,15 @@
     {
       "cat": "Alloying & casting",
       "name": "Copper (LME cash)",
-      "val": "11,985.00",
+      "val": "12,280.00",
       "unit": "$/t",
       "ratio": "—",
       "share": "—",
       "index": "-",
       "risk": "Medium",
       "trend": "up",
-      "src": "LME official cash settlement; value and chart use the same cash basis. As of 30 Dec 2026, LME via Westmetall.",
+      "src": "LME official cash settlement; value and chart use the same cash basis. As of 31 Dec 2026, LME via Westmetall.",
       "hist": [
-        [
-          "08-Dec",
-          12095.5
-        ],
         [
           "09-Dec",
           12195.0
@@ -3774,6 +3781,10 @@
         [
           "30-Dec",
           11985.0
+        ],
+        [
+          "31-Dec",
+          12280.0
         ]
       ],
       "url": "https://www.westmetall.com/en/markdaten.php"
@@ -3798,15 +3809,15 @@
       "name": "Strait of Hormuz transit",
       "val": "174 corroborated crossings (10-16 Dec)",
       "trend": "up",
-      "note": "Heavily restricted, about 80% below pre-war. JMIC kept the threat level at severe on 27 December after six attacks in 79 hours; 16 vessels were struck in the strait since 1 December. As of 28 Dec 2026, Gulf News.",
-      "src": "JMIC via Gulf News (28 Dec 2026) https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724; UKMTO via Gulf News (20 Dec 2026) https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651"
+      "note": "Heavily restricted, about 80% below pre-war. A tanker inbound through the strait was hit by a projectile on 31 December; Orbital Risk counted 49 ships struck in December. As of 31 Dec 2026, Gulf News.",
+      "src": "JMIC via Gulf News (28 Dec 2026) https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724; UKMTO via Gulf News (20 Dec 2026) https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651; Gulf News (31 Dec 2026) https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-31-2026-1.500801256"
     },
     {
       "name": "Red Sea / Bab al Mandeb corridor",
       "val": "4,050 crossings (Q3 2026)",
       "trend": "flat",
-      "note": "Traffic is recovering but still below 2023: 4,050 vessel crossings in Q3, up from 3,580 in Q2. Houthi forces still control the strait. As of 15 Dec 2026, The National.",
-      "src": "The National (15 Dec 2026) https://www.thenationalnews.com/news/mena/2026/12/15/red-sea-shipping-grows-but-remains-below-pre-2023-houthi-attack-levels/"
+      "note": "Q3 crossings were 4,050, up from 3,580 in Q2 but below 2023. A tanker was hit near Jazan on 30 December and the Houthis threatened seven Saudi ports. As of 31 Dec 2026, Gulf News.",
+      "src": "The National (15 Dec 2026) https://www.thenationalnews.com/news/mena/2026/12/15/red-sea-shipping-grows-but-remains-below-pre-2023-houthi-attack-levels/; Gulf News (31 Dec 2026) https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-31-2026-1.500801256"
     },
     {
       "name": "Gulf war-risk insurance",
@@ -4657,37 +4668,37 @@
   "metals_board": [
     {
       "name": "Aluminium",
-      "price": 2532.0,
-      "day": -1.09,
-      "ytd": -15.89,
+      "price": 2465.5,
+      "day": -2.63,
+      "ytd": -18.1,
       "ytd_base": 3010.5
     },
     {
       "name": "Copper",
-      "price": 12016.5,
-      "day": 0.18,
-      "ytd": -3.95,
+      "price": 12100.0,
+      "day": 0.69,
+      "ytd": -3.29,
       "ytd_base": 12511.0
     },
     {
       "name": "Nickel",
-      "price": 14575.0,
-      "day": -1.45,
-      "ytd": -13.83,
+      "price": 14725.0,
+      "day": 1.03,
+      "ytd": -12.95,
       "ytd_base": 16915.0
     },
     {
       "name": "Zinc",
-      "price": 3624.0,
-      "day": -0.17,
-      "ytd": 15.76,
+      "price": 3637.0,
+      "day": 0.36,
+      "ytd": 16.18,
       "ytd_base": 3130.5
     },
     {
       "name": "Lead",
-      "price": 1885.5,
-      "day": 0.13,
-      "ytd": -6.1,
+      "price": 1880.0,
+      "day": -0.29,
+      "ytd": -6.37,
       "ytd_base": 2008.0
     }
   ],
@@ -4711,7 +4722,7 @@
       "Sep-26",
       "Oct-26",
       "Nov-26",
-      "Dec-26 MTD"
+      "Dec-26"
     ],
     "al": [
       100.0,
@@ -4732,7 +4743,7 @@
       130.2,
       121.6,
       123.5,
-      114.3
+      113.6
     ],
     "cu": [
       100.0,
@@ -4753,7 +4764,7 @@
       147.3,
       147.8,
       133.9,
-      121.9
+      122.0
     ],
     "ni": [
       100.0,
@@ -4774,7 +4785,7 @@
       108.8,
       103.2,
       104.4,
-      100.4
+      100.2
     ],
     "zn": [
       100.0,
@@ -4795,7 +4806,7 @@
       151.6,
       144.1,
       141.4,
-      134.1
+      134.3
     ],
     "pb": [
       100.0,
@@ -4818,7 +4829,7 @@
       93.2,
       94.5
     ],
-    "basis": "Monthly average of LME official cash, June 2025 = 100, same basis for all five metals. December covers 1-30 December 2026. Source: LME via Westmetall."
+    "basis": "Monthly average of LME official cash, June 2025 = 100, same basis for all five metals. December 2026 is the full month of 21 sessions. Source: LME via Westmetall."
   },
   "premium_quarters": [
     {
@@ -4886,20 +4897,20 @@
     "https://spglobal.com/energy/en/news-research/latest-news/metals/122926-japanese-q1-aluminum-premium-falls-51-to-125mt-cif-japan"
   ],
   "so_what": {
-    "line": "LME aluminum fell to a new 2026 low of $2,532 on 30 December as EGA's Al Taweelah smelter returned to full production.",
+    "line": "LME aluminum fell to a new 2026 low of $2,465.50 on 31 December, closing the year near its weakest since mid-2025 as Gulf supply returns.",
     "points": [
-      "Price: three-month settled at $2,532, down $28 or 1.09%, and cash at $2,538, down $22. Nickel and zinc also fell; copper and lead rose.",
-      "Supply: EGA restarted all 1,262 Al Taweelah cells by 28 December, ahead of plan. LME stock fell 1,350 t to 221,975 t; cash was $6 above three-month.",
-      "Premiums: the Q1 2027 Japan premium settled at $125/t, against $255 in Q4, and spot fell to $100/t, Platts said. CME US Midwest December futures settled at 88 cents/lb.",
-      "Watch: the LME closes early on 31 December and shuts on 1 January. China's December manufacturing PMI was 49.5. JMIC rates the Hormuz threat severe."
+      "Price: three-month settled at $2,465.50, down $66.50 or 2.63%, and cash at $2,485. The December average cash price was $2,855.57, against $3,106.79 in November.",
+      "Supply: EGA is back at full output at Al Taweelah. LME stock fell 550 t to 221,425 t, and cash was $19.50 above three-month. SMM A00 in China fell 22.2% in December.",
+      "Premiums: the Q1 2027 Japan premium settled at $125/t, against $255 in Q4. CME US Midwest January futures closed at 89 cents/lb.",
+      "Watch: Brent rose 7.13% to $90.33 on reports of possible new US strikes on Iran, and a tanker was hit in Hormuz on 31 December. The LME reopens on 4 January."
     ]
   },
   "forward": {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "basis": "LME official prices via Westmetall. Baseline = LME 3-month official (a traded market price). The central line holds that price flat (an assumption, not a quote for later dates). Range = random-walk cone from realized volatility. Driver score = 3 transparent rules, hit rate measured on history.",
     "source": "London Metal Exchange official settlements via Westmetall (https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash)",
-    "spot_cash": 2538.0,
-    "forward_3m": 2532.0,
+    "spot_cash": 2485.0,
+    "forward_3m": 2465.5,
     "vol": {
       "weekly_pct": 2.1,
       "annual_pct": 15.1,
@@ -4910,265 +4921,265 @@
       {
         "horizon": "1 month",
         "weeks": 4,
-        "central": 2532.0,
-        "lo68": 2428.1,
-        "hi68": 2640.4,
-        "lo95": 2332.3,
-        "hi95": 2748.8
+        "central": 2465.5,
+        "lo68": 2364.3,
+        "hi68": 2571.0,
+        "lo95": 2271.1,
+        "hi95": 2676.6
       },
       {
         "horizon": "3 months",
         "weeks": 13,
-        "central": 2532.0,
-        "lo68": 2347.7,
-        "hi68": 2730.7,
-        "lo95": 2183.5,
-        "hi95": 2936.1
+        "central": 2465.5,
+        "lo68": 2286.1,
+        "hi68": 2659.0,
+        "lo95": 2126.1,
+        "hi95": 2859.0
       },
       {
         "horizon": "6 months",
         "weeks": 26,
-        "central": 2532.0,
-        "lo68": 2275.4,
-        "hi68": 2817.5,
-        "lo95": 2053.6,
-        "hi95": 3121.9
+        "central": 2465.5,
+        "lo68": 2215.6,
+        "hi68": 2743.5,
+        "lo95": 1999.6,
+        "hi95": 3039.9
       }
     ],
     "cone_path": [
       {
-        "date": "2027-01-06",
+        "date": "2027-01-07",
         "weeks": 1,
-        "central": 2532.0,
-        "lo68": 2479.5,
-        "hi68": 2585.6,
-        "lo95": 2430.1,
-        "hi95": 2638.2
+        "central": 2465.5,
+        "lo68": 2414.4,
+        "hi68": 2517.7,
+        "lo95": 2366.3,
+        "hi95": 2568.9
       },
       {
-        "date": "2027-01-13",
+        "date": "2027-01-14",
         "weeks": 2,
-        "central": 2532.0,
-        "lo68": 2458.1,
-        "hi68": 2608.2,
-        "lo95": 2389.1,
-        "hi95": 2683.4
+        "central": 2465.5,
+        "lo68": 2393.5,
+        "hi68": 2539.7,
+        "lo95": 2326.4,
+        "hi95": 2613.0
       },
       {
-        "date": "2027-01-20",
+        "date": "2027-01-21",
         "weeks": 3,
-        "central": 2532.0,
-        "lo68": 2441.7,
-        "hi68": 2625.6,
-        "lo95": 2358.1,
-        "hi95": 2718.7
+        "central": 2465.5,
+        "lo68": 2377.6,
+        "hi68": 2556.6,
+        "lo95": 2296.2,
+        "hi95": 2647.3
       },
       {
-        "date": "2027-01-27",
+        "date": "2027-01-28",
         "weeks": 4,
-        "central": 2532.0,
-        "lo68": 2428.1,
-        "hi68": 2640.4,
-        "lo95": 2332.3,
-        "hi95": 2748.8
+        "central": 2465.5,
+        "lo68": 2364.3,
+        "hi68": 2571.0,
+        "lo95": 2271.1,
+        "hi95": 2676.6
       },
       {
-        "date": "2027-02-03",
+        "date": "2027-02-04",
         "weeks": 5,
-        "central": 2532.0,
-        "lo68": 2416.1,
-        "hi68": 2653.5,
-        "lo95": 2309.8,
-        "hi95": 2775.6
+        "central": 2465.5,
+        "lo68": 2352.6,
+        "hi68": 2583.8,
+        "lo95": 2249.2,
+        "hi95": 2702.7
       },
       {
-        "date": "2027-02-10",
+        "date": "2027-02-11",
         "weeks": 6,
-        "central": 2532.0,
-        "lo68": 2405.3,
-        "hi68": 2665.4,
-        "lo95": 2289.7,
-        "hi95": 2800.0
+        "central": 2465.5,
+        "lo68": 2342.1,
+        "hi68": 2595.4,
+        "lo95": 2229.5,
+        "hi95": 2726.5
       },
       {
-        "date": "2027-02-17",
+        "date": "2027-02-18",
         "weeks": 7,
-        "central": 2532.0,
-        "lo68": 2395.4,
-        "hi68": 2676.3,
-        "lo95": 2271.3,
-        "hi95": 2822.7
+        "central": 2465.5,
+        "lo68": 2332.5,
+        "hi68": 2606.1,
+        "lo95": 2211.6,
+        "hi95": 2748.5
       },
       {
-        "date": "2027-02-24",
+        "date": "2027-02-25",
         "weeks": 8,
-        "central": 2532.0,
-        "lo68": 2386.3,
-        "hi68": 2686.6,
-        "lo95": 2254.3,
-        "hi95": 2843.9
+        "central": 2465.5,
+        "lo68": 2323.6,
+        "hi68": 2616.0,
+        "lo95": 2195.1,
+        "hi95": 2769.2
       },
       {
-        "date": "2027-03-03",
+        "date": "2027-03-04",
         "weeks": 9,
-        "central": 2532.0,
-        "lo68": 2377.7,
-        "hi68": 2696.3,
-        "lo95": 2238.5,
-        "hi95": 2864.0
+        "central": 2465.5,
+        "lo68": 2315.3,
+        "hi68": 2625.5,
+        "lo95": 2179.7,
+        "hi95": 2788.8
       },
       {
-        "date": "2027-03-10",
+        "date": "2027-03-11",
         "weeks": 10,
-        "central": 2532.0,
-        "lo68": 2369.7,
-        "hi68": 2705.5,
-        "lo95": 2223.6,
-        "hi95": 2883.2
+        "central": 2465.5,
+        "lo68": 2307.4,
+        "hi68": 2634.4,
+        "lo95": 2165.2,
+        "hi95": 2807.5
       },
       {
-        "date": "2027-03-17",
+        "date": "2027-03-18",
         "weeks": 11,
-        "central": 2532.0,
-        "lo68": 2362.0,
-        "hi68": 2714.2,
-        "lo95": 2209.5,
-        "hi95": 2901.5
+        "central": 2465.5,
+        "lo68": 2300.0,
+        "hi68": 2643.0,
+        "lo95": 2151.5,
+        "hi95": 2825.3
       },
       {
-        "date": "2027-03-24",
+        "date": "2027-03-25",
         "weeks": 12,
-        "central": 2532.0,
-        "lo68": 2354.7,
-        "hi68": 2722.6,
-        "lo95": 2196.2,
-        "hi95": 2919.1
+        "central": 2465.5,
+        "lo68": 2292.9,
+        "hi68": 2651.1,
+        "lo95": 2138.5,
+        "hi95": 2842.5
       },
       {
-        "date": "2027-03-31",
+        "date": "2027-04-01",
         "weeks": 13,
-        "central": 2532.0,
-        "lo68": 2347.7,
-        "hi68": 2730.7,
-        "lo95": 2183.5,
-        "hi95": 2936.1
+        "central": 2465.5,
+        "lo68": 2286.1,
+        "hi68": 2659.0,
+        "lo95": 2126.1,
+        "hi95": 2859.0
       },
       {
-        "date": "2027-04-07",
+        "date": "2027-04-08",
         "weeks": 14,
-        "central": 2532.0,
-        "lo68": 2341.1,
-        "hi68": 2738.5,
-        "lo95": 2171.3,
-        "hi95": 2952.6
+        "central": 2465.5,
+        "lo68": 2279.6,
+        "hi68": 2666.6,
+        "lo95": 2114.3,
+        "hi95": 2875.1
       },
       {
-        "date": "2027-04-14",
+        "date": "2027-04-15",
         "weeks": 15,
-        "central": 2532.0,
-        "lo68": 2334.6,
-        "hi68": 2746.1,
-        "lo95": 2159.6,
-        "hi95": 2968.6
+        "central": 2465.5,
+        "lo68": 2273.3,
+        "hi68": 2673.9,
+        "lo95": 2102.9,
+        "hi95": 2890.6
       },
       {
-        "date": "2027-04-21",
+        "date": "2027-04-22",
         "weeks": 16,
-        "central": 2532.0,
-        "lo68": 2328.4,
-        "hi68": 2753.4,
-        "lo95": 2148.4,
-        "hi95": 2984.1
+        "central": 2465.5,
+        "lo68": 2267.3,
+        "hi68": 2681.1,
+        "lo95": 2092.0,
+        "hi95": 2905.7
       },
       {
-        "date": "2027-04-28",
+        "date": "2027-04-29",
         "weeks": 17,
-        "central": 2532.0,
-        "lo68": 2322.4,
-        "hi68": 2760.5,
-        "lo95": 2137.6,
-        "hi95": 2999.2
+        "central": 2465.5,
+        "lo68": 2261.4,
+        "hi68": 2688.0,
+        "lo95": 2081.4,
+        "hi95": 2920.5
       },
       {
-        "date": "2027-05-05",
+        "date": "2027-05-06",
         "weeks": 18,
-        "central": 2532.0,
-        "lo68": 2316.6,
-        "hi68": 2767.4,
-        "lo95": 2127.1,
-        "hi95": 3014.0
+        "central": 2465.5,
+        "lo68": 2255.8,
+        "hi68": 2694.7,
+        "lo95": 2071.2,
+        "hi95": 2934.8
       },
       {
-        "date": "2027-05-12",
+        "date": "2027-05-13",
         "weeks": 19,
-        "central": 2532.0,
-        "lo68": 2311.0,
-        "hi68": 2774.2,
-        "lo95": 2117.0,
-        "hi95": 3028.4
+        "central": 2465.5,
+        "lo68": 2250.3,
+        "hi68": 2701.3,
+        "lo95": 2061.4,
+        "hi95": 2948.9
       },
       {
-        "date": "2027-05-19",
+        "date": "2027-05-20",
         "weeks": 20,
-        "central": 2532.0,
-        "lo68": 2305.5,
-        "hi68": 2780.8,
-        "lo95": 2107.1,
-        "hi95": 3042.5
+        "central": 2465.5,
+        "lo68": 2244.9,
+        "hi68": 2707.7,
+        "lo95": 2051.8,
+        "hi95": 2962.6
       },
       {
-        "date": "2027-05-26",
+        "date": "2027-05-27",
         "weeks": 21,
-        "central": 2532.0,
-        "lo68": 2300.2,
-        "hi68": 2787.2,
-        "lo95": 2097.6,
-        "hi95": 3056.4
+        "central": 2465.5,
+        "lo68": 2239.8,
+        "hi68": 2714.0,
+        "lo95": 2042.5,
+        "hi95": 2976.1
       },
       {
-        "date": "2027-06-02",
+        "date": "2027-06-03",
         "weeks": 22,
-        "central": 2532.0,
-        "lo68": 2295.0,
-        "hi68": 2793.5,
-        "lo95": 2088.3,
-        "hi95": 3069.9
+        "central": 2465.5,
+        "lo68": 2234.7,
+        "hi68": 2720.1,
+        "lo95": 2033.5,
+        "hi95": 2989.3
       },
       {
-        "date": "2027-06-09",
+        "date": "2027-06-10",
         "weeks": 23,
-        "central": 2532.0,
-        "lo68": 2289.9,
-        "hi68": 2799.7,
-        "lo95": 2079.3,
-        "hi95": 3083.3
+        "central": 2465.5,
+        "lo68": 2229.8,
+        "hi68": 2726.2,
+        "lo95": 2024.7,
+        "hi95": 3002.3
       },
       {
-        "date": "2027-06-16",
+        "date": "2027-06-17",
         "weeks": 24,
-        "central": 2532.0,
-        "lo68": 2285.0,
-        "hi68": 2805.7,
-        "lo95": 2070.5,
-        "hi95": 3096.3
+        "central": 2465.5,
+        "lo68": 2224.9,
+        "hi68": 2732.1,
+        "lo95": 2016.1,
+        "hi95": 3015.0
       },
       {
-        "date": "2027-06-23",
+        "date": "2027-06-24",
         "weeks": 25,
-        "central": 2532.0,
-        "lo68": 2280.1,
-        "hi68": 2811.7,
-        "lo95": 2061.9,
-        "hi95": 3109.2
+        "central": 2465.5,
+        "lo68": 2220.2,
+        "hi68": 2737.8,
+        "lo95": 2007.8,
+        "hi95": 3027.6
       },
       {
-        "date": "2027-06-30",
+        "date": "2027-07-01",
         "weeks": 26,
-        "central": 2532.0,
-        "lo68": 2275.4,
-        "hi68": 2817.5,
-        "lo95": 2053.6,
-        "hi95": 3121.9
+        "central": 2465.5,
+        "lo68": 2215.6,
+        "hi68": 2743.5,
+        "lo95": 1999.6,
+        "hi95": 3039.9
       }
     ],
     "stance": "Mildly tight",
@@ -5178,7 +5189,7 @@
     "drivers": [
       {
         "name": "Curve carry (cash − 3M)",
-        "value": "+6.00 $/t",
+        "value": "+19.50 $/t",
         "reading": "Tightening",
         "score": 1,
         "rule": "Backwardation (cash above 3M) = prompt physical tightness = bullish; contango = bearish.",
@@ -5186,7 +5197,7 @@
       },
       {
         "name": "Inventory trend (13-week)",
-        "value": "-7.7%",
+        "value": "-7.9%",
         "reading": "Tightening",
         "score": 1,
         "rule": "LME stock falling more than 2% over 13 weeks = tightening = bullish; rising >2% = bearish.",
@@ -5194,7 +5205,7 @@
       },
       {
         "name": "Momentum (3M vs 20-week average)",
-        "value": "2,532 vs 3,005",
+        "value": "2,466 vs 3,002",
         "reading": "Loosening",
         "score": -1,
         "rule": "Price above its 20-week average = uptrend = bullish; below = bearish.",
@@ -5458,9 +5469,9 @@
         "price": 2639.0
       },
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "score": 1,
-        "price": 2532.0
+        "price": 2465.5
       }
     ],
     "backtest": {
@@ -5473,10 +5484,10 @@
       "bear_hit_pct": 22.0,
       "baseline_up_pct": 60.5,
       "cond_return_bullish_pct": 0.01,
-      "cond_return_bearish_pct": 4.31,
-      "edge_pp": -4.3,
+      "cond_return_bearish_pct": 4.27,
+      "edge_pp": -4.26,
       "has_edge": false,
-      "verdict": "These condition indicators showed NO predictive edge when tested: a 37.0% directional hit rate against a 60.5% naive 'always higher' baseline over the same sample, and forward returns after 'tightening' readings averaged 0.01% versus 4.31% after 'loosening' readings. They are therefore published as a read on CURRENT market condition only — not as a price forecast. The forward baseline and probability range above are the forward-looking view.",
+      "verdict": "These condition indicators showed NO predictive edge when tested: a 37.0% directional hit rate against a 60.5% naive 'always higher' baseline over the same sample, and forward returns after 'tightening' readings averaged 0.01% versus 4.27% after 'loosening' readings. They are therefore published as a read on CURRENT market condition only — not as a price forecast. The forward baseline and probability range above are the forward-looking view.",
       "sample_start": "2024-05-24",
       "sample_end": "2026-10-02",
       "caveat": "Measured on overlapping 13-week windows of weekly LME data (119 observations, 2024-05-24 to 2026-10-02). Overlapping windows overstate significance and the sample spans a single, largely rising market — evidence in either direction is weak."
@@ -5895,42 +5906,42 @@
         "price": 2639.0
       },
       {
-        "date": "2026-12-30",
-        "price": 2532.0
+        "date": "2026-12-31",
+        "price": 2465.5
       }
     ]
   },
   "metals_detail": [
     {
       "name": "Copper",
-      "cash": 11985.0,
-      "m3": 12016.5,
-      "avg": 13165.88,
-      "src": "Official for Wed 30-Dec-2026: cash up $59, three-month up $21.50. Three-month is $31.50 above cash. LME stock 350,525 t (-225 t). November average cash $13,165.88. Source: LME via Westmetall.",
+      "cash": 12280.0,
+      "m3": 12100.0,
+      "avg": 12000.74,
+      "src": "Official for Thu 31-Dec-2026: cash up $295, three-month up $83.50. Cash is $180 above three-month. LME stock 347,125 t (-3,400 t). December average cash $12,000.74. Source: LME via Westmetall.",
       "src_url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
     },
     {
       "name": "Nickel",
-      "cash": 14395.0,
-      "m3": 14575.0,
-      "avg": 15653.33,
-      "src": "Official for Wed 30-Dec-2026: cash down $230, three-month down $215. Three-month is $180 above cash. LME stock 251,532 t (-5,076 t). November average cash $15,653.33. Source: LME via Westmetall.",
+      "cash": 14535.0,
+      "m3": 14725.0,
+      "avg": 15028.33,
+      "src": "Official for Thu 31-Dec-2026: cash up $140, three-month up $150. Three-month is $190 above cash. LME stock 251,508 t (-24 t). December average cash $15,028.33. Source: LME via Westmetall.",
       "src_url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Ni_cash"
     },
     {
       "name": "Zinc",
-      "cash": 3660.0,
-      "m3": 3624.0,
-      "avg": 3749.1,
-      "src": "Official for Wed 30-Dec-2026: cash down $36, three-month down $6. Cash is $36 above three-month. LME stock 131,500 t (-6,275 t). November average cash $3,749.10. Source: LME via Westmetall.",
+      "cash": 3679.0,
+      "m3": 3637.0,
+      "avg": 3562.52,
+      "src": "Official for Thu 31-Dec-2026: cash up $19, three-month up $13. Cash is $42 above three-month. LME stock 128,350 t (-3,150 t). December average cash $3,562.52. Source: LME via Westmetall.",
       "src_url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Zn_cash"
     },
     {
       "name": "Lead",
-      "cash": 1884.0,
-      "m3": 1885.5,
-      "avg": 1838.71,
-      "src": "Official for Wed 30-Dec-2026: cash up $5, three-month up $2.50. Three-month is $1.50 above cash. LME stock 219,400 t (-350 t). November average cash $1,838.71. Source: LME via Westmetall.",
+      "cash": 1878.0,
+      "m3": 1880.0,
+      "avg": 1864.07,
+      "src": "Official for Thu 31-Dec-2026: cash down $6, three-month down $5.50. Three-month is $2 above cash. LME stock 219,400 t (+0 t). December average cash $1,864.07. Source: LME via Westmetall.",
       "src_url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Pb_cash"
     }
   ],
@@ -6113,15 +6124,14 @@
     ]
   },
   "metals_series": {
-    "asof": "2026-12-30",
-    "basis": "Official LME cash settlement, last 15 sessions, 8 to 30 December 2026. Source: LME via Westmetall.",
+    "asof": "2026-12-31",
+    "basis": "Official LME cash settlement, last 15 sessions, 9 to 31 December 2026. Source: LME via Westmetall.",
     "src": [
-      "LME official cash settlements via Westmetall (30 Dec 2026)",
+      "LME official cash settlements via Westmetall (31 Dec 2026)",
       "https://www.westmetall.com/en/markdaten.php"
     ],
     "rows": {
       "CU": [
-        12095.5,
         12195.0,
         12270.0,
         12007.0,
@@ -6135,10 +6145,10 @@
         11843.0,
         11946.0,
         11926.0,
-        11985.0
+        11985.0,
+        12280.0
       ],
       "NI": [
-        15065.0,
         15160.0,
         15240.0,
         15025.0,
@@ -6152,10 +6162,10 @@
         14740.0,
         14805.0,
         14625.0,
-        14395.0
+        14395.0,
+        14535.0
       ],
       "ZN": [
-        3481.0,
         3503.5,
         3550.0,
         3495.0,
@@ -6169,10 +6179,10 @@
         3622.0,
         3688.0,
         3696.0,
-        3660.0
+        3660.0,
+        3679.0
       ],
       "PB": [
-        1858.0,
         1883.5,
         1909.0,
         1872.5,
@@ -6186,7 +6196,8 @@
         1872.5,
         1892.0,
         1879.0,
-        1884.0
+        1884.0,
+        1878.0
       ]
     }
   },
