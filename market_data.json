@@ -1,5 +1,5 @@
 {
-  "report_date": "2027-01-01",
+  "report_date": "2027-01-02",
   "kpi_cards": [
     {
       "label": "LME CASH ($/t)",
@@ -373,6 +373,15 @@
       "theme": "LME",
       "horizon": "Immediate",
       "impact": "Bearish",
+      "ts": "2027-01-01",
+      "source": "AL Circle",
+      "url": "https://www.alcircle.com/news/lme-closes-2026-with-over-2-drop-in-aluminium-price-inventory-dips-to-221-975t-122601",
+      "headline": "AL Circle said LME cash aluminum fell 2.13% to $2,483-2,485 on 31 December; opening stock was 221,975 t, with 7,350 t of cancelled warrants."
+    },
+    {
+      "theme": "LME",
+      "horizon": "Immediate",
+      "impact": "Bearish",
       "ts": "2026-12-31",
       "source": "Westmetall",
       "url": "https://www.westmetall.com/en/markdaten.php",
@@ -386,6 +395,15 @@
       "source": "SMM",
       "url": "https://news.metal.com/newscontent/7CLKFJIJDPIARHPEASNGZZSHS6FY3JW2QHYIRMA-december-aluminum-prices-plunge-loss-pressure-gradually-emerges-smm-analysis",
       "headline": "SMM A00 aluminum fell 22.2% in December to 17,850 yuan/t on 31 December; SMM said about 2% of Chinese capacity was loss-making at that price."
+    },
+    {
+      "theme": "China",
+      "horizon": "0-3 months",
+      "impact": "Mixed",
+      "ts": "2026-12-31",
+      "source": "SMM",
+      "url": "https://news.metal.com/newscontent/XOYLVZ2NX2E6CUHB6RQZJFOZBSYRTOBPEUD4HGY-domestic-molten-aluminum-ratio-fell-more-than-expected-in-december-further-decline-expected-in-january",
+      "headline": "SMM said China's molten aluminum ratio fell 4.6 points to 72.4% in December and expects 71.1% in January, adding ingot supply."
     },
     {
       "theme": "Macro",
@@ -469,15 +487,6 @@
       "headline": "The US and China extended their tariff and critical-minerals truce by six months, from 10 January to 10 July 2027, AL Circle reported."
     },
     {
-      "theme": "Russia",
-      "horizon": "2027",
-      "impact": "Mixed",
-      "ts": "2026-12-28",
-      "source": "AL Circle",
-      "url": "https://www.alcircle.com/news/rusal-signs-64-800-tonne-aluminium-sales-deals-worth-201m-with-shareholder-linked-kramz-122539",
-      "headline": "RUSAL signed contracts to sell about 64,800 t of aluminum in 2027 to KRAMZ, an En+ associate, for about $201 million."
-    },
-    {
       "theme": "Hormuz",
       "horizon": "Immediate",
       "impact": "Bullish",
@@ -485,15 +494,6 @@
       "source": "Gulf News",
       "url": "https://gulfnews.com/world/mena/251-maritime-incidents-jmic-warns-of-more-attacks-on-tankers-in-strait-of-hormuz-1.500797724",
       "headline": "JMIC kept the Strait of Hormuz threat level at severe on 27 December after six attacks in 79 hours, and said more tanker attacks are highly likely."
-    },
-    {
-      "theme": "China",
-      "horizon": "Immediate",
-      "impact": "Bearish",
-      "ts": "2026-12-28",
-      "source": "SMM",
-      "url": "https://news.metal.com/newscontent/DROJKOR3WGNT52IPLJVW4ZRS3AHVY4JTWJE2RHA-supply-disruptions-combined-with-low-inventory-limit-short-term-downside-for-aluminum-prices-smm-aluminum-morning-meeting-summary",
-      "headline": "China's aluminum ingot social inventory rose 4,500 t from 24 December to about 430,000 t on 28 December; SMM A00 fell 440 yuan to 18,640 yuan/t on 26 December."
     }
   ],
   "earnings": [
@@ -1660,7 +1660,7 @@
     ]
   ],
   "caveats": [
-    "LME prices and stocks are the official figures for Thu 31 Dec 2026, from Westmetall. The LME is closed on 1 January and reopens on 4 January.",
+    "LME prices and stocks are the official figures for Thu 31 Dec 2026, the last session, from Westmetall. The LME was closed on 1 January and reopens on Mon 4 January.",
     "LME averages are monthly means of official prices for December 2026, the last complete month, with 21 sessions.",
     "Backwardation means cash is above the three-month price. Contango means cash is below it.",
     "Premiums, alumina, raw materials and freight are assessed weekly, monthly or quarterly. Each row shows its own date and may be older than the LME price.",
@@ -1954,12 +1954,20 @@
     ],
     "catalysts": [
       {
-        "date": "Fri 25-Dec-2026 to Fri 01-Jan-2027",
+        "date": "Mon 04-Jan-2027",
+        "date_iso": "2027-01-04",
+        "impact": "Medium",
+        "status": "upcoming",
+        "event": "LME reopens for the first 2027 session, after the 31 December close at $2,465.50 for three-month aluminum.",
+        "url": "https://www.lme.com/-/media/files/news/notices/2026/09/calendar-and-market-holiday-26-231-nonbusiness-days-for-the-remainder-of-2026-and-for-2027.pdf"
+      },
+      {
+        "date": "Resolved Fri 01-Jan-2027",
         "date_iso": "2027-01-01",
         "impact": "Low",
-        "event": "LME closed on 25 and 28 December and on 1 January; shortened hours on 24 and 31 December.",
+        "event": "LME was closed on 25 and 28 December and on 1 January, with shortened hours on 24 and 31 December; it reopens on Mon 4 January.",
         "url": "https://www.lme.com/-/media/files/news/notices/2026/09/calendar-and-market-holiday-26-231-nonbusiness-days-for-the-remainder-of-2026-and-for-2027.pdf",
-        "status": "upcoming"
+        "status": "resolved"
       },
       {
         "date": "Resolved Tue 29-Dec-2026",
@@ -3607,14 +3615,14 @@
     {
       "cat": "Alloying & casting",
       "name": "Silicon metal (#553, East China)",
-      "val": "9,150-9,250",
+      "val": "9,050-9,150",
       "unit": "Y/t",
       "ratio": "—",
       "share": "—",
       "index": "-",
       "risk": "Medium",
       "trend": "down",
-      "src": "Oxygen-blown #553 in East China at 9,150-9,250 yuan; value and chart show the low end. #441 is 9,300-9,400. As of 18 Dec 2026, SMM.",
+      "src": "Oxygen-blown #553 in East China at 9,050-9,150 yuan; value and chart show the low end. #441 is 9,150-9,250. As of 31 Dec 2026, SMM.",
       "hist": [
         [
           "10-Jul",
@@ -3647,9 +3655,13 @@
         [
           "18-Dec",
           9150
+        ],
+        [
+          "31-Dec",
+          9050
         ]
       ],
-      "url": "https://news.metal.com/newscontent/JEVV7IULWQH3RYWRLJUPBY3P3TSNSJ6TOOL7MFA-adc12-stabilizes-and-consolidates-after-decline-cost-support-tug-of-war-with-off-season-demand-smm-cast-aluminum-alloy-morning-comment"
+      "url": "https://news.metal.com/newscontent/535UUBNLRWYKRMCUJNYNFENJLAFSV24N3WKL5NI-weak-market-sentiment-drags-silicon-metal-futures-and-spot-prices-lower"
     },
     {
       "cat": "Alloying & casting",
